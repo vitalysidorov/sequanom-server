@@ -1,3 +1,3 @@
-FROM mirror.gcr.io/library/redis:7.2.17-alpine@sha256:2f66de68111e64c3927859f158f8e666066dae2b97d9f82770a6f37a5aa1c335
+FROM mirror.gcr.io/library/redis:8.12.2-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
 RUN apk upgrade --no-cache
 USER 999:1000
