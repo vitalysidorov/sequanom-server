@@ -7,7 +7,7 @@ COPY backend/src ./src
 COPY client/web ../client/web
 RUN mvn $MAVEN_ARGS clean package -DskipTests
 
-FROM mirror.gcr.io/library/eclipse-temurin:21-jre-noble@sha256:24993b031606539deb2743c4623a63285995177fcabbf8f99378a241dddab5f7
+FROM mirror.gcr.io/library/eclipse-temurin:25-jre-noble@sha256:e1f573688f5faf6da5726c0edc3a52bfd8b160f512532ba3aa5a37a79d5c9ffb
 WORKDIR /app
 COPY --from=java-builder /build/sequanom/backend/target/*.jar app.jar
 EXPOSE 8080
