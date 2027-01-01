@@ -1,0 +1,52 @@
+{
+  "seed": 20261227,
+  "catalogSizes": [
+    26,
+    1000,
+    10000
+  ],
+  "maximumTargets": 10000,
+  "reads": 100000,
+  "readLength": 150,
+  "flankLength": 30,
+  "phred": 40,
+  "fixedPositivePanel": 13,
+  "fixedNegativePanel": 13,
+  "backgroundReads": 69948,
+  "guaranteedRefReads": 3,
+  "altReadsPerPositive": 4,
+  "files": {
+    "truth.tsv": {
+      "bytes": 305407,
+      "sha256": "4be10cb08f259387be69d9b9da7c4211b94ffd58efbc5ffdedd56c92f1913919"
+    },
+    "catalog_26.tsv": {
+      "bytes": 4048,
+      "sha256": "0f64a57f92b80cd38261f84de5a28b0762d059aeadb76f6d6d07333530c2e29a"
+    },
+    "mutscan_26.csv": {
+      "bytes": 2533,
+      "sha256": "fdc8a404dca6838bf1492ef94f5343c022152ad2be7cb63435dc9ddc69fb3480"
+    },
+    "catalog_1000.tsv": {
+      "bytes": 152381,
+      "sha256": "1e84b36334a79dccf37bec543bde3220577a0f383b6405b78b7b7cb648fed410"
+    },
+    "mutscan_1000.csv": {
+      "bytes": 94873,
+      "sha256": "04a8104b4f61d18797fc1f9607041b80bc16f169be7b5d10abc2bd39916af988"
+    },
+    "catalog_10000.tsv": {
+      "bytes": 1523381,
+      "sha256": "fdccb96328dedaae80f3edee19db79b024d4748eea64d8e6356ed37de92f9fbb"
+    },
+    "mutscan_10000.csv": {
+      "bytes": 948073,
+      "sha256": "e3e34c1f5f2f1d0755a8d6631d503ea166ca9e03b70b6a7a444d261d9a7ed044"
+    },
+    "mixed.fastq": {
+      "bytes": 33109057,
+      "sha256": "b26a4a3b161e5a995da022643b59d898725d971f280bfd5414e7176d8b830d75"
+    }
+  }
+}

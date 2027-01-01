@@ -1,0 +1,7 @@
+{
+  "binarySha256": "93653dfeef605b7de00af0f65284ece0924554a641e4471dd510e0065ba613e3",
+  "expectedVersion": "1.14.1",
+  "threads": 4,
+  "virtualMemoryLimitKiB": 3500000,
+  "timeoutSeconds": 120
+}

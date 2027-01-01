@@ -1,0 +1,32 @@
+{
+  "data/prepared/replicate1/targets.tsv": {
+    "name": "targets.tsv",
+    "bytes": 3843,
+    "sha256": "aebf17a85bd24913757558ade48137c14b63127a1b7e79340971ca30971c04b6",
+    "records": null
+  },
+  "data/prepared/replicate1/normal.fastq": {
+    "name": "normal.fastq",
+    "bytes": 74055304,
+    "sha256": "8e55eca3690be5422fb6fef84f885fd053a5da69f1d0f75c8172a42e85511961",
+    "records": null
+  },
+  "data/prepared/replicate1/tumor.fastq": {
+    "name": "tumor.fastq",
+    "bytes": 74047136,
+    "sha256": "63b1b4bfad748f7c86e7c2a4bc4ee722eaa490d2c61a7e4edcd0cc356bd602da",
+    "records": null
+  },
+  "data/prepared/replicate1/coverage_q25.tsv": {
+    "name": "coverage_q25.tsv",
+    "bytes": 4819,
+    "sha256": "c5cb898e92f7e679678ce9315c5884b7e8b8f596b44ec6a5b00c26097b08e90c",
+    "records": null
+  },
+  "data/prepared/replicate1/truth.tsv": {
+    "name": "truth.tsv",
+    "bytes": 1282,
+    "sha256": "1a1504940fa2966bb3b89af4f6a2d329a4fe352df0e6b30bc513e94d67c940d9",
+    "records": null
+  }
+}

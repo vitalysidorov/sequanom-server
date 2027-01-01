@@ -1,0 +1,625 @@
+{
+  "runs": [
+    {
+      "rep": "replicate1",
+      "role": "tumor",
+      "wallSeconds": 5.639840232001006,
+      "exitCode": 0,
+      "timeRecord": "595420\t6.98\t1.58",
+      "version": "1.14.1",
+      "rawJsonSha256": "8c869fb8c9bfbcfcf65ad88d6de158d8e6e9b32a4325d6e2b49edaed1b896ec1",
+      "nativeCounts": {
+        "chr1:194735339:A>AT": 4,
+        "chr1:227880191:GAA>G": 7,
+        "chr3:67821389:ATC>A": 6,
+        "chr4:69200378:TG>T": 6,
+        "chr5:10528183:GCT>G": 9,
+        "chr7:87111152:ATTC>A": 8,
+        "chr8:15026886:CT>C": 4,
+        "chr8:57908496:AT>A": 12,
+        "chr9:93797634:A>ATTTT": 7,
+        "chr10:19296312:A>ACAT": 6,
+        "chr11:104346923:AT>A": 11,
+        "chr13:100413837:T>TTA": 26,
+        "chr17:66357470:T>TTTA": 10
+      },
+      "nativeMetricsRows": [
+        {
+          "id": "chr1:194735339:A>AT",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "INS",
+          "label": 1,
+          "assessable": false,
+          "call": true
+        },
+        {
+          "id": "chr1:227880191:GAA>G",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr3:67821389:ATC>A",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": false,
+          "call": true
+        },
+        {
+          "id": "chr4:69200378:TG>T",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr5:10528183:GCT>G",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr7:87111152:ATTC>A",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr8:15026886:CT>C",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr8:57908496:AT>A",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr9:93797634:A>ATTTT",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "INS",
+          "label": 1,
+          "assessable": false,
+          "call": true
+        },
+        {
+          "id": "chr10:19296312:A>ACAT",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "INS",
+          "label": 1,
+          "assessable": false,
+          "call": true
+        },
+        {
+          "id": "chr11:104346923:AT>A",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr13:100413837:T>TTA",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "INS",
+          "label": 1,
+          "assessable": false,
+          "call": true
+        },
+        {
+          "id": "chr17:66357470:T>TTTA",
+          "rep": "replicate1",
+          "role": "tumor",
+          "kind": "INS",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        }
+      ]
+    },
+    {
+      "rep": "replicate1",
+      "role": "normal",
+      "wallSeconds": 6.028658480001468,
+      "exitCode": 0,
+      "timeRecord": "595388\t7.30\t1.83",
+      "version": "1.14.1",
+      "rawJsonSha256": "7f326cda9805833dc447a6fa9976bcb61829f8b8c1d5de15ccaf859f9fa1e502",
+      "nativeCounts": {
+        "chr8:57908496:AT>A": 14,
+        "chr11:104346923:AT>A": 8
+      },
+      "nativeMetricsRows": [
+        {
+          "id": "chr1:194735339:A>AT",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "INS",
+          "label": 0,
+          "assessable": false,
+          "call": false
+        },
+        {
+          "id": "chr1:227880191:GAA>G",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr3:67821389:ATC>A",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": false,
+          "call": false
+        },
+        {
+          "id": "chr4:69200378:TG>T",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr5:10528183:GCT>G",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr7:87111152:ATTC>A",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr8:15026886:CT>C",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": false,
+          "call": false
+        },
+        {
+          "id": "chr8:57908496:AT>A",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr9:93797634:A>ATTTT",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "INS",
+          "label": 0,
+          "assessable": false,
+          "call": false
+        },
+        {
+          "id": "chr10:19296312:A>ACAT",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "INS",
+          "label": 0,
+          "assessable": false,
+          "call": false
+        },
+        {
+          "id": "chr11:104346923:AT>A",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": false,
+          "call": true
+        },
+        {
+          "id": "chr13:100413837:T>TTA",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "INS",
+          "label": 0,
+          "assessable": false,
+          "call": false
+        },
+        {
+          "id": "chr17:66357470:T>TTTA",
+          "rep": "replicate1",
+          "role": "normal",
+          "kind": "INS",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        }
+      ]
+    },
+    {
+      "rep": "replicate2",
+      "role": "tumor",
+      "wallSeconds": 13.789046134999808,
+      "exitCode": 0,
+      "timeRecord": "595872\t17.71\t3.32",
+      "version": "1.14.1",
+      "rawJsonSha256": "9904c9a6c489cdf9fb8b82519e035e81f688eb8559ce63e1dbe65b54aae73436",
+      "nativeCounts": {
+        "chr1:194735339:A>AT": 14,
+        "chr1:227880191:GAA>G": 19,
+        "chr3:67821389:ATC>A": 15,
+        "chr4:69200378:TG>T": 34,
+        "chr5:10528183:GCT>G": 15,
+        "chr7:87111152:ATTC>A": 23,
+        "chr8:15026886:CT>C": 5,
+        "chr8:57908496:AT>A": 39,
+        "chr9:93797634:A>ATTTT": 21,
+        "chr10:19296312:A>ACAT": 24,
+        "chr11:104346923:AT>A": 26,
+        "chr13:100413837:T>TTA": 41,
+        "chr17:66357470:T>TTTA": 22
+      },
+      "nativeMetricsRows": [
+        {
+          "id": "chr1:194735339:A>AT",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "INS",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr1:227880191:GAA>G",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr3:67821389:ATC>A",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": false,
+          "call": true
+        },
+        {
+          "id": "chr4:69200378:TG>T",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr5:10528183:GCT>G",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr7:87111152:ATTC>A",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr8:15026886:CT>C",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr8:57908496:AT>A",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr9:93797634:A>ATTTT",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "INS",
+          "label": 1,
+          "assessable": false,
+          "call": true
+        },
+        {
+          "id": "chr10:19296312:A>ACAT",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "INS",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr11:104346923:AT>A",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "DEL",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr13:100413837:T>TTA",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "INS",
+          "label": 1,
+          "assessable": false,
+          "call": true
+        },
+        {
+          "id": "chr17:66357470:T>TTTA",
+          "rep": "replicate2",
+          "role": "tumor",
+          "kind": "INS",
+          "label": 1,
+          "assessable": true,
+          "call": true
+        }
+      ]
+    },
+    {
+      "rep": "replicate2",
+      "role": "normal",
+      "wallSeconds": 13.50281982100023,
+      "exitCode": 0,
+      "timeRecord": "595416\t18.66\t3.29",
+      "version": "1.14.1",
+      "rawJsonSha256": "52b81aafd6603e35ccbe40439012850b6269e10d8001d4d1604bc5110b34974f",
+      "nativeCounts": {
+        "chr8:57908496:AT>A": 36,
+        "chr11:104346923:AT>A": 25
+      },
+      "nativeMetricsRows": [
+        {
+          "id": "chr1:194735339:A>AT",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "INS",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr1:227880191:GAA>G",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr3:67821389:ATC>A",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": false,
+          "call": false
+        },
+        {
+          "id": "chr4:69200378:TG>T",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr5:10528183:GCT>G",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr7:87111152:ATTC>A",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr8:15026886:CT>C",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr8:57908496:AT>A",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr9:93797634:A>ATTTT",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "INS",
+          "label": 0,
+          "assessable": false,
+          "call": false
+        },
+        {
+          "id": "chr10:19296312:A>ACAT",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "INS",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        },
+        {
+          "id": "chr11:104346923:AT>A",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "DEL",
+          "label": 0,
+          "assessable": true,
+          "call": true
+        },
+        {
+          "id": "chr13:100413837:T>TTA",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "INS",
+          "label": 0,
+          "assessable": false,
+          "call": false
+        },
+        {
+          "id": "chr17:66357470:T>TTTA",
+          "rep": "replicate2",
+          "role": "normal",
+          "kind": "INS",
+          "label": 0,
+          "assessable": true,
+          "call": false
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "replicate1": {
+      "total": {
+        "TP": 8,
+        "FP": 1,
+        "FN": 0,
+        "TN": 5,
+        "unassessed": 12,
+        "recall": 1.0,
+        "precision": 0.8888888888888888,
+        "f1": 0.9411764705882353
+      },
+      "byType": {
+        "INS": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 1,
+          "unassessed": 8,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "TP": 7,
+          "FP": 1,
+          "FN": 0,
+          "TN": 4,
+          "unassessed": 4,
+          "recall": 1.0,
+          "precision": 0.875,
+          "f1": 0.9333333333333333
+        }
+      }
+    },
+    "replicate2": {
+      "total": {
+        "TP": 10,
+        "FP": 2,
+        "FN": 0,
+        "TN": 8,
+        "unassessed": 6,
+        "recall": 1.0,
+        "precision": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      },
+      "byType": {
+        "INS": {
+          "TP": 3,
+          "FP": 0,
+          "FN": 0,
+          "TN": 3,
+          "unassessed": 4,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "TP": 7,
+          "FP": 2,
+          "FN": 0,
+          "TN": 5,
+          "unassessed": 2,
+          "recall": 1.0,
+          "precision": 0.7777777777777778,
+          "f1": 0.875
+        }
+      }
+    }
+  },
+  "scope": "One fresh native CLI run per sample, Q25 depth proxy from independent exact oracle. Native MutScan and strict SequAnom matching differ."
+}

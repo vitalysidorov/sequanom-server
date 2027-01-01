@@ -1,0 +1,182 @@
+[
+  {
+    "size": 1000,
+    "role": "tumor",
+    "kind": "SNV",
+    "targets": 500,
+    "oracleMatches": 500,
+    "ref": 1089,
+    "alt": 549,
+    "ambiguous": 0
+  },
+  {
+    "size": 1000,
+    "role": "tumor",
+    "kind": "INS",
+    "targets": 250,
+    "oracleMatches": 250,
+    "ref": 32,
+    "alt": 17,
+    "ambiguous": 0
+  },
+  {
+    "size": 1000,
+    "role": "tumor",
+    "kind": "DEL",
+    "targets": 250,
+    "oracleMatches": 250,
+    "ref": 0,
+    "alt": 0,
+    "ambiguous": 0
+  },
+  {
+    "size": 1000,
+    "role": "normal",
+    "kind": "SNV",
+    "targets": 500,
+    "oracleMatches": 500,
+    "ref": 1632,
+    "alt": 1,
+    "ambiguous": 0
+  },
+  {
+    "size": 1000,
+    "role": "normal",
+    "kind": "INS",
+    "targets": 250,
+    "oracleMatches": 250,
+    "ref": 56,
+    "alt": 0,
+    "ambiguous": 0
+  },
+  {
+    "size": 1000,
+    "role": "normal",
+    "kind": "DEL",
+    "targets": 250,
+    "oracleMatches": 250,
+    "ref": 0,
+    "alt": 0,
+    "ambiguous": 0
+  },
+  {
+    "size": 10000,
+    "role": "tumor",
+    "kind": "SNV",
+    "targets": 5000,
+    "oracleMatches": 5000,
+    "ref": 1913,
+    "alt": 549,
+    "ambiguous": 0
+  },
+  {
+    "size": 10000,
+    "role": "tumor",
+    "kind": "INS",
+    "targets": 2500,
+    "oracleMatches": 2500,
+    "ref": 1053,
+    "alt": 24,
+    "ambiguous": 0
+  },
+  {
+    "size": 10000,
+    "role": "tumor",
+    "kind": "DEL",
+    "targets": 2500,
+    "oracleMatches": 2500,
+    "ref": 0,
+    "alt": 0,
+    "ambiguous": 0
+  },
+  {
+    "size": 10000,
+    "role": "normal",
+    "kind": "SNV",
+    "targets": 5000,
+    "oracleMatches": 5000,
+    "ref": 2354,
+    "alt": 3,
+    "ambiguous": 0
+  },
+  {
+    "size": 10000,
+    "role": "normal",
+    "kind": "INS",
+    "targets": 2500,
+    "oracleMatches": 2500,
+    "ref": 930,
+    "alt": 2,
+    "ambiguous": 0
+  },
+  {
+    "size": 10000,
+    "role": "normal",
+    "kind": "DEL",
+    "targets": 2500,
+    "oracleMatches": 2500,
+    "ref": 2,
+    "alt": 0,
+    "ambiguous": 0
+  },
+  {
+    "size": 100000,
+    "role": "tumor",
+    "kind": "SNV",
+    "targets": 95000,
+    "oracleMatches": 95000,
+    "ref": 9986,
+    "alt": 1169,
+    "ambiguous": 205
+  },
+  {
+    "size": 100000,
+    "role": "tumor",
+    "kind": "INS",
+    "targets": 2500,
+    "oracleMatches": 2500,
+    "ref": 1053,
+    "alt": 24,
+    "ambiguous": 0
+  },
+  {
+    "size": 100000,
+    "role": "tumor",
+    "kind": "DEL",
+    "targets": 2500,
+    "oracleMatches": 2500,
+    "ref": 0,
+    "alt": 0,
+    "ambiguous": 0
+  },
+  {
+    "size": 100000,
+    "role": "normal",
+    "kind": "SNV",
+    "targets": 95000,
+    "oracleMatches": 95000,
+    "ref": 8912,
+    "alt": 467,
+    "ambiguous": 264
+  },
+  {
+    "size": 100000,
+    "role": "normal",
+    "kind": "INS",
+    "targets": 2500,
+    "oracleMatches": 2500,
+    "ref": 930,
+    "alt": 2,
+    "ambiguous": 0
+  },
+  {
+    "size": 100000,
+    "role": "normal",
+    "kind": "DEL",
+    "targets": 2500,
+    "oracleMatches": 2500,
+    "ref": 2,
+    "alt": 0,
+    "ambiguous": 0
+  }
+]

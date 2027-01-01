@@ -1,0 +1,161 @@
+{
+  "databaseSlot": "blue",
+  "databaseGeneration": 4,
+  "indexedTargets": 32,
+  "readsProcessed": 2000,
+  "eligibleReads": 2000,
+  "candidatePairs": 180,
+  "redisBucketLookups": 146,
+  "bucketPrecheckEnabled": true,
+  "bucketPresenceBits": 1048576,
+  "bucketPresenceHashes": 3,
+  "bucketPresenceVersion": "v3",
+  "scanMs": 21,
+  "minAltReads": 3,
+  "minBasePhred": 25,
+  "scanBatchSize": 128,
+  "scanParallelism": 4,
+  "interpretation": "Research-only read evidence for known variants; targets not listed are unobserved, not negative. No somatic classification or diagnosis.",
+  "evidence": [
+    {
+      "variantId": "synthetic_000",
+      "refReads": 5,
+      "altReads": 5,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "synthetic_001",
+      "refReads": 5,
+      "altReads": 5,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "synthetic_002",
+      "refReads": 5,
+      "altReads": 5,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "synthetic_003",
+      "refReads": 5,
+      "altReads": 5,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "synthetic_004",
+      "refReads": 5,
+      "altReads": 5,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "synthetic_005",
+      "refReads": 5,
+      "altReads": 5,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "synthetic_006",
+      "refReads": 5,
+      "altReads": 5,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "synthetic_007",
+      "refReads": 5,
+      "altReads": 5,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "synthetic_008",
+      "refReads": 10,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_009",
+      "refReads": 10,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_010",
+      "refReads": 10,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_011",
+      "refReads": 10,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_012",
+      "refReads": 10,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_013",
+      "refReads": 10,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_014",
+      "refReads": 10,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_015",
+      "refReads": 10,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_016",
+      "refReads": 5,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_017",
+      "refReads": 5,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_018",
+      "refReads": 5,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "synthetic_019",
+      "refReads": 5,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    }
+  ]
+}

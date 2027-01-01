@@ -1,0 +1,1972 @@
+{
+  "all": {
+    "TP": 19,
+    "FP": 3,
+    "FN": 1,
+    "TN": 26,
+    "unassessed": 191,
+    "recall": 0.95,
+    "precision": 0.8636363636363636,
+    "f1": 0.9047619047619048
+  },
+  "classes": {
+    "SNV": {
+      "TP": 18,
+      "FP": 3,
+      "FN": 1,
+      "TN": 25,
+      "unassessed": 5,
+      "recall": 0.9473684210526315,
+      "precision": 0.8571428571428571,
+      "f1": 0.9
+    },
+    "INS": {
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "TN": 1,
+      "unassessed": 18,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "DEL": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "TN": 0,
+      "unassessed": 168,
+      "recall": null,
+      "precision": null,
+      "f1": null
+    }
+  },
+  "controls": {
+    "SNV": [
+      {
+        "id": "chr17:4545725:T>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 50,
+        "call": true
+      },
+      {
+        "id": "chr17:20470236:G>C",
+        "role": "tumor",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 84,
+        "call": true
+      },
+      {
+        "id": "chr17:47758333:A>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 36,
+        "call": true
+      },
+      {
+        "id": "chr17:64791407:G>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 29,
+        "call": true
+      },
+      {
+        "id": "chr17:70045541:C>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 40,
+        "call": false
+      },
+      {
+        "id": "chr17:73788893:A>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 40,
+        "call": true
+      },
+      {
+        "id": "chr17:74626061:C>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 90,
+        "call": true
+      },
+      {
+        "id": "chr17:79979195:G>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 90,
+        "call": true
+      },
+      {
+        "id": "chr19:6248682:A>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 29,
+        "call": true
+      },
+      {
+        "id": "chr19:7529965:G>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 31,
+        "call": true
+      },
+      {
+        "id": "chr19:10471326:C>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 9,
+        "call": true
+      },
+      {
+        "id": "chr19:22029139:G>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 41,
+        "call": true
+      },
+      {
+        "id": "chr19:22415094:G>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 71,
+        "call": true
+      },
+      {
+        "id": "chr19:42815161:C>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 28,
+        "call": true
+      },
+      {
+        "id": "chr19:56656869:G>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 45,
+        "call": true
+      },
+      {
+        "id": "chr19:58025263:G>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 20,
+        "call": true
+      },
+      {
+        "id": "chr22:15670151:C>A",
+        "role": "tumor",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 200,
+        "call": true
+      },
+      {
+        "id": "chr22:21234864:A>T",
+        "role": "tumor",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 54,
+        "call": true
+      },
+      {
+        "id": "chr22:24726034:G>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 114,
+        "call": true
+      },
+      {
+        "id": "chr22:33922925:G>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 86,
+        "call": true
+      },
+      {
+        "id": "chr22:38944742:G>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:39236803:G>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 37,
+        "call": true
+      },
+      {
+        "id": "chr22:39309876:G>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 46,
+        "call": true
+      },
+      {
+        "id": "chr22:42459420:G>T",
+        "role": "tumor",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:42459432:A>G",
+        "role": "tumor",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:44981696:G>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 59,
+        "call": true
+      },
+      {
+        "id": "chr17:4545725:T>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 51,
+        "call": false
+      },
+      {
+        "id": "chr17:20470236:G>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 120,
+        "call": false
+      },
+      {
+        "id": "chr17:47758333:A>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 55,
+        "call": false
+      },
+      {
+        "id": "chr17:64791407:G>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 46,
+        "call": false
+      },
+      {
+        "id": "chr17:70045541:C>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 38,
+        "call": false
+      },
+      {
+        "id": "chr17:73788893:A>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 24,
+        "call": false
+      },
+      {
+        "id": "chr17:74626061:C>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 87,
+        "call": false
+      },
+      {
+        "id": "chr17:79979195:G>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 54,
+        "call": false
+      },
+      {
+        "id": "chr19:6248682:A>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 44,
+        "call": false
+      },
+      {
+        "id": "chr19:7529965:G>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 31,
+        "call": false
+      },
+      {
+        "id": "chr19:10471326:C>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 13,
+        "call": false
+      },
+      {
+        "id": "chr19:22029139:G>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 33,
+        "call": false
+      },
+      {
+        "id": "chr19:22415094:G>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 66,
+        "call": false
+      },
+      {
+        "id": "chr19:42815161:C>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 22,
+        "call": false
+      },
+      {
+        "id": "chr19:56656869:G>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 22,
+        "call": false
+      },
+      {
+        "id": "chr19:58025263:G>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 24,
+        "call": false
+      },
+      {
+        "id": "chr22:15670151:C>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 181,
+        "call": false
+      },
+      {
+        "id": "chr22:21234864:A>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 93,
+        "call": false
+      },
+      {
+        "id": "chr22:24726034:G>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 77,
+        "call": false
+      },
+      {
+        "id": "chr22:33922925:G>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 58,
+        "call": false
+      },
+      {
+        "id": "chr22:38944742:G>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 9,
+        "call": false
+      },
+      {
+        "id": "chr22:39236803:G>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 45,
+        "call": false
+      },
+      {
+        "id": "chr22:39309876:G>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 34,
+        "call": false
+      },
+      {
+        "id": "chr22:42459420:G>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 48,
+        "call": false
+      },
+      {
+        "id": "chr22:42459432:A>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 49,
+        "call": false
+      },
+      {
+        "id": "chr22:44981696:G>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 42,
+        "call": false
+      }
+    ],
+    "INS": [
+      {
+        "id": "chr17:30350398:T>TG",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:59793924:C>CT",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:66357470:T>TTTA",
+        "role": "tumor",
+        "label": 1,
+        "assessable": true,
+        "depth_pairs": 26,
+        "call": true
+      },
+      {
+        "id": "chr17:75198845:A>AT",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:10528056:G>GC",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:24297951:T>TA",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:21950616:G>GT",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:40974217:A>AT",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:41711173:C>CT",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:42818712:T>TAAA",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:30350398:T>TG",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:59793924:C>CT",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:66357470:T>TTTA",
+        "role": "normal",
+        "label": 0,
+        "assessable": true,
+        "depth_pairs": 29,
+        "call": false
+      },
+      {
+        "id": "chr17:75198845:A>AT",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:10528056:G>GC",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:24297951:T>TA",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:21950616:G>GT",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:40974217:A>AT",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:41711173:C>CT",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:42818712:T>TAAA",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      }
+    ],
+    "DEL": [
+      {
+        "id": "chr17:10457595:GC>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:11567324:CT>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:13652468:GA>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:14749065:GC>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:15218326:GACCAGGAT>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:16617165:CT>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:20664714:AT>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:22329316:GA>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:2567387:TAGGGAATTGATACAGA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:32702316:TTCATAATATTAGTTTGCTAGGGGAATG>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:33459433:GAAACCACACACATCATT>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:3816762:ACAGGCTCATGCCTGTAATCC>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:39784409:CT>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:39843438:GA>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:46752123:GGCTGGGCTCCTAGAAATTTCATGCAAACTACT>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:4742811:CATGAGGGATACGGAGAAG>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:4818361:TGGACAGAATCCTGAA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:5059695:GGGGCAGTTAGGGGAGTGCTGGGGAGAGGGAGGGAGAAAGGGA>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:50837811:GGCCAAGGTCAT>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:59955803:AAATTGAGAATCAAACCCTGAAGTCTGCTGACCACACATAGGTACTAGG>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:6146073:TGGGCTGGAAAGTCCCAGATA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:64092541:GAGTCTGGGCCC>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:68778765:CA>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:73924153:TGGTCTTGCACTATGGA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:77455642:AG>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:78606540:GGAAAC>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:79268333:CA>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:79978461:TG>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:81069770:TCCCAGCCTTCCTCGGTGGA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:938756:AGATAAAATTAAGAACAGAACAGGCTGG>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:14141312:TAA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:15041141:TTTTTTG>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:15114940:CCATCTTTGTGGATAATAAATAAATATG>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:16279755:GCTGGGCACGATGGCTCATGC>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:16928637:CT>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:17669132:CAAGGTGCTTCCAGGAAAGG>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:18177598:CGGGAGGCGGGGGCCAGACTT>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:21307623:GA>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:21536794:TAAGAG>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:21710575:AC>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:21979430:TC>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:22411129:GC>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:23419341:CCGCCCCGTCTGAGA>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:28490439:CA>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:28853510:CA>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:29745241:TGAGAGTGGGAGGCCCGCAGGGCAGGGCACTTTG>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:30476957:GT>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:30533875:AGCCCAGAGAAGGTTCTCTT>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:31605603:AAGAACAGAG>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:31766462:TA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:32469494:TA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:33157060:GGTGGTGCACACCTGTAGTCTCA>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:33970269:TCTAA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:34556620:AG>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:36062922:CTGTCTTTTCTTGACTTTCAGGATCTTGACATTTTTTTTTT>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:38902046:CA>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:41313257:GCTTTGGTTCTTGTCTTGATTCTGATGA>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:50142358:TA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:51275855:GTACCTGCAAGCATGGAAGCTTTACTTTTTTTTTA>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:56908711:CCTGATTATACCAAATCCCAGGAACATTTCAACA>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:8969814:ACGTGGAATTTCCTTGTG>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:12608043:GAGAGTT>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:22827769:TA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:22832819:AT>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:23399372:TCC>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:23806269:AAGGAAGACC>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:24015349:CT>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:25865813:CT>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:25894918:GAGTGAGCACTCAAGAACTTTAGAC>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:27023342:GCGGAATACCTAATGCTTTTC>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:27071999:AG>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:27140977:AT>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:28538401:TTATATGGATAGAC>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:28709273:TTAATGGATACCCTTGGATTTATTTGGATTACTCCAAA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:32370820:AT>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:33608303:TTCTGTA>T",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:37582949:CTGGGGAAGAAGCAATGAAACCACCT>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:37723212:GA>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:38469226:CCAAGCACCGGGCAT>C",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:39112897:GCAGTATATACAAACAGTAGAATATTAGGAGATTCTAT>G",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:39166135:ACTAGTATGAGC>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:44301603:ACCCATGTTC>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:48222802:ACTCAGTCACACACTCTC>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:50036869:ATTACAGGTGTGAGCCGCCGCG>A",
+        "role": "tumor",
+        "label": 1,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:10457595:GC>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:11567324:CT>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:13652468:GA>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:14749065:GC>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:15218326:GACCAGGAT>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:16617165:CT>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:20664714:AT>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:22329316:GA>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:2567387:TAGGGAATTGATACAGA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:32702316:TTCATAATATTAGTTTGCTAGGGGAATG>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:33459433:GAAACCACACACATCATT>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:3816762:ACAGGCTCATGCCTGTAATCC>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:39784409:CT>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:39843438:GA>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:46752123:GGCTGGGCTCCTAGAAATTTCATGCAAACTACT>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:4742811:CATGAGGGATACGGAGAAG>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:4818361:TGGACAGAATCCTGAA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:5059695:GGGGCAGTTAGGGGAGTGCTGGGGAGAGGGAGGGAGAAAGGGA>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:50837811:GGCCAAGGTCAT>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:59955803:AAATTGAGAATCAAACCCTGAAGTCTGCTGACCACACATAGGTACTAGG>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:6146073:TGGGCTGGAAAGTCCCAGATA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:64092541:GAGTCTGGGCCC>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:68778765:CA>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:73924153:TGGTCTTGCACTATGGA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:77455642:AG>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:78606540:GGAAAC>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:79268333:CA>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:79978461:TG>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:81069770:TCCCAGCCTTCCTCGGTGGA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr17:938756:AGATAAAATTAAGAACAGAACAGGCTGG>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:14141312:TAA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:15041141:TTTTTTG>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:15114940:CCATCTTTGTGGATAATAAATAAATATG>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:16279755:GCTGGGCACGATGGCTCATGC>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:16928637:CT>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:17669132:CAAGGTGCTTCCAGGAAAGG>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:18177598:CGGGAGGCGGGGGCCAGACTT>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:21307623:GA>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:21536794:TAAGAG>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:21710575:AC>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:21979430:TC>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:22411129:GC>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:23419341:CCGCCCCGTCTGAGA>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:28490439:CA>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:28853510:CA>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:29745241:TGAGAGTGGGAGGCCCGCAGGGCAGGGCACTTTG>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:30476957:GT>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:30533875:AGCCCAGAGAAGGTTCTCTT>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:31605603:AAGAACAGAG>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:31766462:TA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:32469494:TA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:33157060:GGTGGTGCACACCTGTAGTCTCA>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:33970269:TCTAA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:34556620:AG>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:36062922:CTGTCTTTTCTTGACTTTCAGGATCTTGACATTTTTTTTTT>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:38902046:CA>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:41313257:GCTTTGGTTCTTGTCTTGATTCTGATGA>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:50142358:TA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:51275855:GTACCTGCAAGCATGGAAGCTTTACTTTTTTTTTA>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:56908711:CCTGATTATACCAAATCCCAGGAACATTTCAACA>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr19:8969814:ACGTGGAATTTCCTTGTG>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:12608043:GAGAGTT>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:22827769:TA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:22832819:AT>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:23399372:TCC>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:23806269:AAGGAAGACC>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:24015349:CT>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:25865813:CT>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:25894918:GAGTGAGCACTCAAGAACTTTAGAC>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:27023342:GCGGAATACCTAATGCTTTTC>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:27071999:AG>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:27140977:AT>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:28538401:TTATATGGATAGAC>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:28709273:TTAATGGATACCCTTGGATTTATTTGGATTACTCCAAA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:32370820:AT>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:33608303:TTCTGTA>T",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:37582949:CTGGGGAAGAAGCAATGAAACCACCT>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:37723212:GA>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:38469226:CCAAGCACCGGGCAT>C",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:39112897:GCAGTATATACAAACAGTAGAATATTAGGAGATTCTAT>G",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:39166135:ACTAGTATGAGC>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:44301603:ACCCATGTTC>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:48222802:ACTCAGTCACACACTCTC>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      },
+      {
+        "id": "chr22:50036869:ATTACAGGTGTGAGCCGCCGCG>A",
+        "role": "normal",
+        "label": 0,
+        "assessable": false,
+        "depth_pairs": 0,
+        "call": false
+      }
+    ]
+  }
+}

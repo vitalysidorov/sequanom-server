@@ -1,0 +1,399 @@
+{
+  "databaseSlot": "blue",
+  "databaseGeneration": 8,
+  "indexedTargets": 10000,
+  "readsProcessed": 500000,
+  "eligibleReads": 500000,
+  "candidatePairs": 2582,
+  "redisBucketLookups": 11311,
+  "bucketPrecheckEnabled": true,
+  "bucketPresenceBits": 1048576,
+  "bucketPresenceHashes": 3,
+  "bucketPresenceVersion": "v3",
+  "scanMs": 4441,
+  "minAltReads": 3,
+  "minBasePhred": 25,
+  "scanBatchSize": 128,
+  "scanParallelism": 4,
+  "interpretation": "Research-only read evidence for known variants; targets not listed are unobserved, not negative. No somatic classification or diagnosis.",
+  "evidence": [
+    {
+      "variantId": "chr17:20470236:G>C",
+      "refReads": 120,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:28609808:T>C",
+      "refReads": 7,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:43121331:T>C",
+      "refReads": 28,
+      "altReads": 1,
+      "ambiguousReads": 0,
+      "status": "BELOW_ALT_READ_THRESHOLD"
+    },
+    {
+      "variantId": "chr17:4545725:T>C",
+      "refReads": 88,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:4545867:G>A",
+      "refReads": 58,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:47758333:A>G",
+      "refReads": 98,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:47947659:G>T",
+      "refReads": 1,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:64791407:G>C",
+      "refReads": 46,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:70045541:C>T",
+      "refReads": 38,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:73788893:A>T",
+      "refReads": 24,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:74626061:C>T",
+      "refReads": 87,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:79979195:G>A",
+      "refReads": 54,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr17:8227032:G>T",
+      "refReads": 37,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr19:10471326:C>T",
+      "refReads": 13,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr19:2137496:A>G",
+      "refReads": 1,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr19:22029139:G>T",
+      "refReads": 62,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr19:22415094:G>A",
+      "refReads": 66,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr19:4013296:T>C",
+      "refReads": 51,
+      "altReads": 1,
+      "ambiguousReads": 0,
+      "status": "BELOW_ALT_READ_THRESHOLD"
+    },
+    {
+      "variantId": "chr19:42815161:C>T",
+      "refReads": 22,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr19:49637392:C>T",
+      "refReads": 2,
+      "altReads": 1,
+      "ambiguousReads": 0,
+      "status": "BELOW_ALT_READ_THRESHOLD"
+    },
+    {
+      "variantId": "chr19:56656869:G>T",
+      "refReads": 38,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr19:58025263:G>A",
+      "refReads": 45,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr19:6248682:A>T",
+      "refReads": 45,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr19:7529965:G>T",
+      "refReads": 31,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:15670151:C>A",
+      "refReads": 181,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:20566166:A>G",
+      "refReads": 83,
+      "altReads": 1,
+      "ambiguousReads": 0,
+      "status": "BELOW_ALT_READ_THRESHOLD"
+    },
+    {
+      "variantId": "chr22:21234864:A>T",
+      "refReads": 95,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:23875027:G>T",
+      "refReads": 89,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:24726034:G>C",
+      "refReads": 77,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:31822705:C>T",
+      "refReads": 2,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:31822738:C>G",
+      "refReads": 2,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:31822748:A>G",
+      "refReads": 2,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:33922925:G>T",
+      "refReads": 109,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:36227326:A>T",
+      "refReads": 1,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:38944742:G>A",
+      "refReads": 10,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:39236803:G>A",
+      "refReads": 45,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:39309876:G>C",
+      "refReads": 34,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:40345669:C>T",
+      "refReads": 23,
+      "altReads": 6,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr22:40345686:A>G",
+      "refReads": 1,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:41515420:G>A",
+      "refReads": 47,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:41515497:G>A",
+      "refReads": 64,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:41515521:C>T",
+      "refReads": 0,
+      "altReads": 103,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr22:41515787:G>A",
+      "refReads": 58,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:41515796:C>G",
+      "refReads": 58,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:41515815:A>T",
+      "refReads": 57,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:42459420:G>T",
+      "refReads": 48,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:42459432:A>G",
+      "refReads": 49,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:44981696:G>A",
+      "refReads": 42,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:50447231:T>C",
+      "refReads": 13,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:50447359:C>G",
+      "refReads": 4,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:50447512:G>C",
+      "refReads": 69,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:50447571:A>G",
+      "refReads": 48,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:50447593:G>A",
+      "refReads": 48,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr22:50447609:C>G",
+      "refReads": 48,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    }
+  ]
+}

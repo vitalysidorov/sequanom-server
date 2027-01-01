@@ -1,0 +1,20 @@
+{
+  "authEnabled": true,
+  "authMode": "local",
+  "redisACL": true,
+  "transport": "loopback HTTP",
+  "roleSeparation": true,
+  "tokenAcquisitionExcluded": true,
+  "appImage": "sha256:223e47e23db334b459b0f974d0fff4f22b69f217f2e935315c40ba90f18b1a5f",
+  "redisImage": "sha256:c9ca91767b984f9f609d41c4acc5b2bcaf581557087daf826184f4dae2459f61",
+  "keycloakImage": "sha256:d6fa62cdbf02f731d58ecc23d26dc90d3696a7bd839d6452189ad19b454bb165",
+  "phases": [
+    "synthetic",
+    "presence",
+    "rep1",
+    "rep2",
+    "mixed",
+    "load"
+  ],
+  "repeats": 2
+}

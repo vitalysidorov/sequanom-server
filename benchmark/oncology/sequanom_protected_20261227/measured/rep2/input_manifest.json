@@ -1,0 +1,56 @@
+{
+  "data/prepared/replicate2/targets.tsv": {
+    "name": "targets.tsv",
+    "bytes": 3843,
+    "sha256": "aebf17a85bd24913757558ade48137c14b63127a1b7e79340971ca30971c04b6",
+    "records": null
+  },
+  "data/prepared/replicate2/catalog_1000.tsv": {
+    "name": "catalog_1000.tsv",
+    "bytes": 145911,
+    "sha256": "80f3400c4170e3a823b8b73250ab5a346e4691659f6c1c4d59e9e2025fe2c3fc",
+    "records": null
+  },
+  "data/prepared/replicate2/catalog_100000.tsv": {
+    "name": "catalog_100000.tsv",
+    "bytes": 14586140,
+    "sha256": "80d1467d5500ff376341114335028994765ec43bfe506dec5a9c6f6d90dd547e",
+    "records": null
+  },
+  "data/prepared/replicate2/oracle_100000.tsv": {
+    "name": "oracle_100000.tsv",
+    "bytes": 14468082,
+    "sha256": "f7213991d1a4f28b49756b61e4477a5c24c49312c7badfb3a4ccd564dd83ec9d",
+    "records": null
+  },
+  "data/prepared/replicate2/oracle_10000.tsv": {
+    "name": "oracle_10000.tsv",
+    "bytes": 1445995,
+    "sha256": "007fd46395a1042053df38bed7d27ea1617a146c41a4be03f3ef23f1a887bf50",
+    "records": null
+  },
+  "data/prepared/replicate2/truth.tsv": {
+    "name": "truth.tsv",
+    "bytes": 1282,
+    "sha256": "1a1504940fa2966bb3b89af4f6a2d329a4fe352df0e6b30bc513e94d67c940d9",
+    "records": null
+  },
+  "data/prepared/replicate2/normal.fastq": {
+    "name": "normal.fastq",
+    "bytes": 185458236,
+    "sha256": "abd0ffeeb2f2a8b6e10a0c58e016b370a6c0fb60ecf0435227ba60515c6a07ec",
+    "records": null
+  },
+  "data/prepared/replicate2/tumor.fastq": {
+    "name": "tumor.fastq",
+    "bytes": 185428144,
+    "sha256": "9ee70b4a6cb3a48af1426314827ab7327c53afa209b76ca12de12e834d359c28",
+    "records": null
+  },
+  "data/prepared/replicate2/catalog_10000.tsv": {
+    "name": "catalog_10000.tsv",
+    "bytes": 1458678,
+    "sha256": "bcf82f9bc5c3381d4e24f8675bc71ed42761bbbc1d850982bc6dd0e476cbd94a",
+    "records": null
+  }
+}

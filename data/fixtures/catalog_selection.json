@@ -1,0 +1,31 @@
+{
+  "source": "ClinVar archived 20261208 GRCh38",
+  "rule": "biallelic SNV ACGT, single substitution, checked REF and centered 61 nt ACGT context; exclude panel/duplicate IDs; SHA256 rank of lsh-validation-v1:<variant_id> within each chromosome",
+  "counts": {
+    "chr17": {
+      "vcf_rows": 279157,
+      "not_biallelic_snv": 25728,
+      "eligible": 253429
+    },
+    "chr19": {
+      "vcf_rows": 262941,
+      "eligible": 248894,
+      "not_biallelic_snv": 14047
+    },
+    "chr22": {
+      "vcf_rows": 100038,
+      "eligible": 92918,
+      "not_biallelic_snv": 7120
+    }
+  },
+  "1000": {
+    "chr17": 325,
+    "chr19": 325,
+    "chr22": 324
+  },
+  "10000": {
+    "chr17": 3325,
+    "chr19": 3325,
+    "chr22": 3324
+  }
+}

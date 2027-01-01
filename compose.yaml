@@ -1,0 +1,157 @@
+name: sequanom
+services:
+  redis-gene:
+    image: sequanom-redis:local
+    build:
+      context: docker/redis
+    entrypoint:
+      - /bin/sh
+      - -ec
+      - >-
+        if [ -z "$${REDISCLI_AUTH}" ] ||
+        ! grep -q '^user sequanom-app on ' /etc/redis/users.acl ||
+        ! grep -q '^user sequanom-ops on ' /etc/redis/users.acl ||
+        [ "$$(head -n 1 /etc/redis/users.acl)" != 'user default reset off ~human-snv-sequanom-v1:* ~db:human-snv-sequanom-v1:* +multi +exec +discard +select +set +hset +sadd +incr +del +pexpireat +zadd +zrem' ]; then
+        echo "Redis ACL missing or obsolete; stop the old stack and run scripts/init_local_auth.py --ensure-redis (or create fresh local auth)." >&2; exit 1;
+        fi;
+        exec /usr/local/bin/docker-entrypoint.sh "$$@"
+      - --
+    command: >
+      redis-server
+      --appendonly yes
+      --save 60 1000
+      --maxmemory 512mb
+      --maxmemory-policy noeviction
+      --io-threads 1
+      --io-threads-do-reads no
+      --aclfile /etc/redis/users.acl
+    environment:
+      REDISCLI_AUTH: "${SEQUANOM_REDIS_OPS_PASSWORD:-}"
+    volumes:
+      - gene-data:/data
+      - type: bind
+        source: "${SEQUANOM_REDIS_ACL_FILE:-./auth/redis-deny.acl}"
+        target: /etc/redis/users.acl
+        read_only: true
+        bind:
+          create_host_path: true
+    networks:
+      - dna-net
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli --user sequanom-ops ping | grep -qx PONG"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+      start_period: 5s
+    restart: unless-stopped
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.8.4@sha256:d6fa62cdbf02f731d58ecc23d26dc90d3696a7bd839d6452189ad19b454bb165
+    entrypoint:
+      - /bin/bash
+      - -ec
+      - >-
+        if [ -z "$${KC_BOOTSTRAP_ADMIN_USERNAME}" ] || [ -z "$${KC_BOOTSTRAP_ADMIN_PASSWORD}" ]; then
+        echo "Generate local auth with scripts/init_local_auth.py and supply its .env" >&2; exit 1;
+        fi;
+        exec /opt/keycloak/bin/kc.sh start-dev --import-realm --hostname=http://127.0.0.1:18090
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: "${SEQUANOM_KEYCLOAK_ADMIN_USERNAME:-}"
+      KC_BOOTSTRAP_ADMIN_PASSWORD: "${SEQUANOM_KEYCLOAK_ADMIN_PASSWORD:-}"
+      KC_HEALTH_ENABLED: "true"
+      JAVA_OPTS_KC_HEAP: "-Xms128m -Xmx512m"
+    ports:
+      - "127.0.0.1:18090:8080"
+    volumes:
+      - keycloak-data:/opt/keycloak/data
+      - type: bind
+        source: "${SEQUANOM_KEYCLOAK_REALM_FILE:-./auth/realm-template.json}"
+        target: /opt/keycloak/data/import/sequanom-realm.json
+        read_only: true
+        bind:
+          create_host_path: true
+      - "./auth/themes/sequanom:/opt/keycloak/themes/sequanom:ro"
+    networks:
+      - dna-net
+    healthcheck:
+      test: >-
+        bash -c 'exec 3<>/dev/tcp/127.0.0.1/9000; printf "GET /health/ready HTTP/1.1\r\nHost: localhost\r\nConnection: close\r\n\r\n" >&3; grep -q "200 OK" <&3'
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 60s
+    restart: unless-stopped
+
+  app:
+    build: .
+    image: sequanom:local
+    ports:
+      - "127.0.0.1:18080:8080"
+    environment:
+      SERVER_PORT: "8080"
+      SEQUANOM_AUTH_ENABLED: "true"
+      SEQUANOM_AUTH_MODE: "local"
+      SEQUANOM_AUTH_ISSUER_URI: http://127.0.0.1:18090/realms/sequanom
+      SEQUANOM_AUTH_JWK_SET_URI: http://keycloak:8080/realms/sequanom/protocol/openid-connect/certs
+      SEQUANOM_AUTH_AUDIENCE: sequanom-api
+      SEQUANOM_LIMIT_SCAN_BYTES: "${SEQUANOM_LIMIT_SCAN_BYTES:-2147483648}"
+      SEQUANOM_LIMIT_CATALOG_BYTES: "${SEQUANOM_LIMIT_CATALOG_BYTES:-268435456}"
+      SEQUANOM_LIMIT_READS: "${SEQUANOM_LIMIT_READS:-2000000}"
+      SEQUANOM_LIMIT_TARGETS: "${SEQUANOM_LIMIT_TARGETS:-250000}"
+      SEQUANOM_LIMIT_READ_LENGTH: "${SEQUANOM_LIMIT_READ_LENGTH:-10000}"
+      SEQUANOM_LIMIT_FASTQ_METADATA_LENGTH: "${SEQUANOM_LIMIT_FASTQ_METADATA_LENGTH:-8192}"
+      SEQUANOM_LIMIT_CATALOG_LINE_LENGTH: "${SEQUANOM_LIMIT_CATALOG_LINE_LENGTH:-4096}"
+      SEQUANOM_LIMIT_CONCURRENT_SCANS: "${SEQUANOM_LIMIT_CONCURRENT_SCANS:-4}"
+      SEQUANOM_LIMIT_PRINCIPAL_SCANS: "${SEQUANOM_LIMIT_PRINCIPAL_SCANS:-2}"
+      SEQUANOM_LIMIT_SCAN_SECONDS: "${SEQUANOM_LIMIT_SCAN_SECONDS:-900}"
+      SEQUANOM_LIMIT_UPLOAD_IDLE_SECONDS: "${SEQUANOM_LIMIT_UPLOAD_IDLE_SECONDS:-30}"
+      SEQUANOM_LIMIT_BUCKET_MEMBERS: "${SEQUANOM_LIMIT_BUCKET_MEMBERS:-4096}"
+      SEQUANOM_LIMIT_BATCH_CANDIDATES: "${SEQUANOM_LIMIT_BATCH_CANDIDATES:-100000}"
+      SEQUANOM_LIMIT_TOTAL_CANDIDATES: "${SEQUANOM_LIMIT_TOTAL_CANDIDATES:-20000000}"
+      SEQUANOM_LIMIT_EVIDENCE: "${SEQUANOM_LIMIT_EVIDENCE:-50000}"
+      SCREENER_VARIANT_SEED_BATCH_SIZE: "${SCREENER_VARIANT_SEED_BATCH_SIZE:-256}"
+      SCREENER_VARIANT_BATCH_SIZE: "${SCREENER_VARIANT_BATCH_SIZE:-128}"
+      SCREENER_VARIANT_ANALYZE_PARALLELISM: "${SCREENER_VARIANT_ANALYZE_PARALLELISM:-4}"
+      JAVA_TOOL_OPTIONS: "-Xms128m -Xmx768m"
+      SPRING_DATA_REDIS_GENE_HOST: redis-gene
+      SPRING_DATA_REDIS_GENE_PORT: "6379"
+      SPRING_DATA_REDIS_GENE_USERNAME: "sequanom-app"
+      SPRING_DATA_REDIS_GENE_PASSWORD: "${SEQUANOM_REDIS_APP_PASSWORD:-}"
+      SPRING_DATA_REDIS_GENE_DATABASE: "0"
+      SPRING_DATA_REDIS_GENE_TIMEOUT: "10s"
+      SPRING_DATA_REDIS_GENE_MIN_IDLE: "4"
+      SPRING_DATA_REDIS_GENE_MAX_IDLE: "8"
+      SPRING_DATA_REDIS_GENE_MAX_TOTAL: "16"
+
+      MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE: "health,info,prometheus"
+      MANAGEMENT_ENDPOINT_HEALTH_PROBES_ENABLED: "true"
+      MANAGEMENT_HEALTH_REDIS_ENABLED: "true"
+      MANAGEMENT_ENDPOINT_HEALTH_GROUP_READINESS_INCLUDE: "readinessState,redis"
+      MANAGEMENT_ENDPOINT_HEALTH_GROUP_LIVENESS_INCLUDE: "livenessState"
+
+      LOG_LEVEL_APP: "INFO"
+      LOG_LEVEL_LETTUCE: "WARN"
+
+    depends_on:
+      redis-gene:
+        condition: service_healthy
+      keycloak:
+        condition: service_healthy
+    networks:
+      - dna-net
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health | grep -q UP"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+
+volumes:
+  gene-data:
+  keycloak-data:
+
+networks:
+  dna-net:
+    driver: bridge
+

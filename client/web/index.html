@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>SequAnom - Sequence evidence</title>
+  <link rel="stylesheet" href="/ui/styles.css">
+  <script type="module" src="/ui/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="/ui/">SequAnom<span>.</span></a>
+    <nav aria-label="Workspace">
+      <button id="tab-analysis" class="tab active" aria-current="page">Analysis</button>
+      <button id="tab-catalog" class="tab" hidden>Catalog</button>
+    </nav>
+    <div class="top-actions">
+      <button id="theme" class="outline small" type="button" aria-label="Switch color theme">Dark</button>
+      <span id="identity" class="identity muted">Connecting…</span>
+      <button id="auth" class="outline small" type="button" disabled>Sign in</button>
+    </div>
+  </header>
+  <main>
+    <p id="notice" role="status" class="notice" hidden></p>
+    <section id="analysis" class="workspace" aria-labelledby="analysis-heading">
+      <h1 id="analysis-heading" class="visually-hidden">Sequence evidence</h1>
+      <div class="two-col">
+        <section class="panel input-panel" aria-labelledby="upload-heading">
+          <div class="section-title"><h2 id="upload-heading">Input files</h2><span class="index">01</span></div>
+          <label class="drop" id="fastq-drop" for="fastq">
+            <span class="drop-plus">+</span>
+            <strong>Choose or drop FASTQ files</strong>
+            <span class="muted">.fastq, .fq, .fastq.gz, .fq.gz</span>
+          </label>
+          <input id="fastq" type="file" accept=".fastq,.fq,.fastq.gz,.fq.gz" multiple class="visually-hidden" />
+          <ul id="fastq-list" class="files" aria-live="polite"></ul>
+          <p id="scan-limit" class="muted small-print"></p>
+          <div class="actions">
+            <button id="run-analysis" class="primary" disabled>Run analysis</button>
+            <button id="clear-fastq" class="outline" type="button" disabled>Clear</button>
+            <button id="cancel-analysis" class="outline" type="button" hidden>Cancel</button>
+          </div>
+          <div id="scan-progress" class="progress-block" hidden>
+            <progress id="scan-bar" max="1"></progress><p id="scan-state" role="status"></p>
+          </div>
+          <p id="scan-error" class="error" role="alert" hidden></p>
+        </section>
+        <section class="panel overview" aria-labelledby="overview-heading">
+          <div class="section-title"><h2 id="overview-heading">Run overview</h2><span class="index">02</span></div>
+          <p id="scan-empty" class="empty">The summary will appear here after analysis. Files are streamed; the application does not save raw reads.</p>
+          <div id="scan-summary" hidden>
+            <div class="metrics">
+              <div><span class="metric-label">Reads processed</span><strong id="metric-reads">-</strong></div>
+              <div><span class="metric-label">Eligible reads</span><strong id="metric-eligible">-</strong></div>
+              <div><span class="metric-label">ALT evidence targets</span><strong id="metric-alt">-</strong></div>
+              <div><span class="metric-label">Time / server</span><strong id="metric-time">-</strong></div>
+            </div>
+            <dl class="facts">
+              <div><dt>Catalog</dt><dd id="metric-generation">-</dd></div>
+              <div><dt>Indexed targets</dt><dd id="metric-targets">-</dd></div>
+              <div><dt>Quality / ALT threshold</dt><dd id="metric-threshold">-</dd></div>
+            </dl>
+          </div>
+          <p class="caption">Research use only. Sequence evidence is not a clinical diagnosis or variant confirmation.</p>
+        </section>
+      </div>
+      <section id="analysis-results" class="results" hidden aria-labelledby="results-heading">
+        <div class="section-title results-heading">
+          <h2 id="results-heading" class="visually-hidden">Analysis results</h2>
+          <div class="export" aria-label="Export complete result">
+            <label for="scan-export-format">Export table</label>
+            <select id="scan-export-format"><option value="csv">CSV</option><option value="tsv">TSV</option><option value="json">JSON (full)</option></select>
+            <button id="export-scan" class="primary">Download</button>
+          </div>
+        </div>
+        <div class="chart-grid">
+          <figure class="panel chart-panel"><figcaption><h3>Evidence distribution</h3><span>Catalog targets by status</span></figcaption><div id="status-chart" class="chart"></div></figure>
+          <figure class="panel chart-panel"><figcaption><h3>Allele support</h3><span>Top six targets by ALT read count</span></figcaption><div id="allele-chart" class="chart"></div></figure>
+        </div>
+        <div class="table-toolbar">
+          <h3>Variant table</h3>
+          <label class="search"><span class="visually-hidden">Search variant ID</span><input id="variant-search" type="search" placeholder="Find variant ID"></label>
+          <label><span class="visually-hidden">Filter by evidence status</span><select id="status-filter"><option value="">All statuses</option><option value="ALT_EVIDENCE">ALT evidence</option><option value="BELOW_ALT_READ_THRESHOLD">Below ALT threshold</option><option value="REF_EVIDENCE_ONLY">REF only</option><option value="AMBIGUOUS_EVIDENCE_ONLY">Ambiguous only</option></select></label>
+        </div>
+        <div class="table-scroll"><table><thead><tr><th>Variant ID</th><th>REF reads</th><th>ALT reads</th><th>Ambiguous</th><th>Evidence status</th></tr></thead><tbody id="evidence-body"></tbody></table></div>
+        <div class="pagination"><span id="table-count" role="status"></span><button id="page-prev" class="outline small">Previous</button><button id="page-next" class="outline small">Next</button></div>
+        <p class="caption">Counts are per read. Absence of reported evidence does not establish absence of a variant.</p>
+      </section>
+    </section>
+    <section id="catalog" class="workspace" hidden aria-labelledby="catalog-heading">
+      <h1 id="catalog-heading" class="visually-hidden">Catalog management</h1>
+      <div class="two-col">
+        <section class="panel" aria-labelledby="catalog-upload-heading">
+          <div class="section-title"><h2 id="catalog-upload-heading">Variant catalog</h2><span class="index">01</span></div>
+          <label id="tsv-drop" for="tsv" class="drop">
+            <span class="drop-plus">+</span><strong>Choose or drop a TSV file</strong><span class="muted">UTF-8 · four tab-separated columns</span>
+          </label>
+          <input id="tsv" type="file" accept=".tsv" class="visually-hidden">
+          <ul id="tsv-list" class="files" aria-live="polite"></ul>
+          <p class="small-print mono">variant_id · ref_context · alt_context · variant_offset</p>
+          <p id="catalog-limit" class="muted small-print"></p>
+          <label class="confirm"><input type="checkbox" id="confirm-catalog"> I understand that this publishes a new shared catalog version.</label>
+          <div class="actions"><button id="run-catalog" class="primary" disabled>Publish catalog</button><button id="clear-tsv" class="outline" disabled>Clear</button><button id="cancel-catalog" class="outline" hidden>Cancel upload</button></div>
+          <div id="catalog-progress" class="progress-block" hidden><progress id="catalog-bar" max="1"></progress><p id="catalog-state" role="status"></p></div>
+          <p id="catalog-error" class="error" role="alert" hidden></p>
+        </section>
+        <section class="panel overview">
+          <div class="section-title"><h2>Publication report</h2><span class="index">02</span></div>
+          <p id="catalog-empty" class="empty">Publication metadata will appear after a successful update.</p>
+          <div id="catalog-summary" hidden>
+            <div class="metrics">
+              <div><span class="metric-label">Targets</span><strong id="catalog-targets">-</strong></div>
+              <div><span class="metric-label">Build time</span><strong id="catalog-time">-</strong></div>
+              <div><span class="metric-label">Generation</span><strong id="catalog-generation">-</strong></div>
+              <div><span class="metric-label">Active slot</span><strong id="catalog-slot">-</strong></div>
+            </div>
+            <div class="section-title"><h3>Publication metadata</h3><span class="index">03</span></div>
+            <div class="table-scroll"><table><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody id="catalog-body"></tbody></table></div>
+            <div class="export"><label for="catalog-export-format">Export table</label><select id="catalog-export-format"><option value="csv">CSV</option><option value="tsv">TSV</option><option value="json">JSON (full)</option></select><button id="export-catalog" class="primary">Download</button></div>
+          </div>
+          <p class="caption">Keep source catalogs independently. When a publication request is cancelled or interrupted, verify the active generation before retrying.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer><span>SEQUANOM / RESEARCH SOFTWARE</span><span>SNV · SHORT INDEL · SUBSTITUTION</span></footer>
+</body>
+</html>
+

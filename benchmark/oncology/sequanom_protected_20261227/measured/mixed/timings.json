@@ -1,0 +1,338 @@
+[
+  {
+    "size": 1000,
+    "role": "tumor",
+    "scanSeconds": [
+      4.148417905000315,
+      3.845170467000571
+    ],
+    "medianSeconds": 3.996794186000443,
+    "medianReadsPerSecond": 125100.2620428513,
+    "resources": {
+      "redis": {
+        "used_memory": "41988232",
+        "used_memory_rss": "52432896",
+        "used_memory_peak": "47626320",
+        "maxmemory": "536870912",
+        "maxmemory_policy": "noeviction"
+      },
+      "dbsize": 199424,
+      "dockerStats": [
+        {
+          "BlockIO": "160MB / 160kB",
+          "CPUPerc": "0.65%",
+          "Container": "9fbcf4ddb400efeb895ceb4ff48eac805a9d071f362aac07b6afd953a8578464",
+          "ID": "9fbcf4ddb400",
+          "MemPerc": "8.68%",
+          "MemUsage": "466.4MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-app-1",
+          "NetIO": "4.16GB / 801MB",
+          "PIDs": "49"
+        },
+        {
+          "BlockIO": "326MB / 183MB",
+          "CPUPerc": "0.41%",
+          "Container": "ff9e68d39bf3580143eb7b43cab8a8ddca85d09742d47c88dcbf3e47ee9ef32c",
+          "ID": "ff9e68d39bf3",
+          "MemPerc": "13.13%",
+          "MemUsage": "705.6MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-keycloak-1",
+          "NetIO": "20.2kB / 15.1kB",
+          "PIDs": "43"
+        },
+        {
+          "BlockIO": "31.8MB / 72.5MB",
+          "CPUPerc": "5.07%",
+          "Container": "9ece200223fb0f9d7ebfd3fa14fdd3850fc64e5378dc72301c78175e94b059fb",
+          "ID": "9ece200223fb",
+          "MemPerc": "0.95%",
+          "MemUsage": "50.94MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-redis-gene-1",
+          "NetIO": "785MB / 181MB",
+          "PIDs": "6"
+        }
+      ],
+      "note": "Post-operation snapshots, not peak per-request."
+    }
+  },
+  {
+    "size": 1000,
+    "role": "normal",
+    "scanSeconds": [
+      5.66472487899955,
+      4.639317418999781
+    ],
+    "medianSeconds": 5.1520211489996655,
+    "medianReadsPerSecond": 97049.29105290683,
+    "resources": {
+      "redis": {
+        "used_memory": "42008704",
+        "used_memory_rss": "51863552",
+        "used_memory_peak": "47626320",
+        "maxmemory": "536870912",
+        "maxmemory_policy": "noeviction"
+      },
+      "dbsize": 199424,
+      "dockerStats": [
+        {
+          "BlockIO": "160MB / 172kB",
+          "CPUPerc": "1.03%",
+          "Container": "9fbcf4ddb400efeb895ceb4ff48eac805a9d071f362aac07b6afd953a8578464",
+          "ID": "9fbcf4ddb400",
+          "MemPerc": "8.68%",
+          "MemUsage": "466.6MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-app-1",
+          "NetIO": "4.53GB / 803MB",
+          "PIDs": "50"
+        },
+        {
+          "BlockIO": "326MB / 183MB",
+          "CPUPerc": "0.40%",
+          "Container": "ff9e68d39bf3580143eb7b43cab8a8ddca85d09742d47c88dcbf3e47ee9ef32c",
+          "ID": "ff9e68d39bf3",
+          "MemPerc": "13.15%",
+          "MemUsage": "706.5MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-keycloak-1",
+          "NetIO": "20.8kB / 18.5kB",
+          "PIDs": "43"
+        },
+        {
+          "BlockIO": "31.8MB / 72.5MB",
+          "CPUPerc": "0.25%",
+          "Container": "9ece200223fb0f9d7ebfd3fa14fdd3850fc64e5378dc72301c78175e94b059fb",
+          "ID": "9ece200223fb",
+          "MemPerc": "0.93%",
+          "MemUsage": "50.15MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-redis-gene-1",
+          "NetIO": "786MB / 182MB",
+          "PIDs": "6"
+        }
+      ],
+      "note": "Post-operation snapshots, not peak per-request."
+    }
+  },
+  {
+    "size": 10000,
+    "role": "tumor",
+    "scanSeconds": [
+      5.249062860999402,
+      4.210206158999426
+    ],
+    "medianSeconds": 4.729634509999414,
+    "medianReadsPerSecond": 105716.41401526857,
+    "resources": {
+      "redis": {
+        "used_memory": "6839472",
+        "used_memory_rss": "18853888",
+        "used_memory_peak": "47626320",
+        "maxmemory": "536870912",
+        "maxmemory_policy": "noeviction"
+      },
+      "dbsize": 21851,
+      "dockerStats": [
+        {
+          "BlockIO": "160MB / 172kB",
+          "CPUPerc": "0.58%",
+          "Container": "9fbcf4ddb400efeb895ceb4ff48eac805a9d071f362aac07b6afd953a8578464",
+          "ID": "9fbcf4ddb400",
+          "MemPerc": "8.68%",
+          "MemUsage": "466.7MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-app-1",
+          "NetIO": "4.92GB / 828MB",
+          "PIDs": "49"
+        },
+        {
+          "BlockIO": "326MB / 183MB",
+          "CPUPerc": "0.46%",
+          "Container": "ff9e68d39bf3580143eb7b43cab8a8ddca85d09742d47c88dcbf3e47ee9ef32c",
+          "ID": "ff9e68d39bf3",
+          "MemPerc": "13.13%",
+          "MemUsage": "705.8MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-keycloak-1",
+          "NetIO": "20.8kB / 18.5kB",
+          "PIDs": "43"
+        },
+        {
+          "BlockIO": "31.9MB / 92.3MB",
+          "CPUPerc": "0.24%",
+          "Container": "9ece200223fb0f9d7ebfd3fa14fdd3850fc64e5378dc72301c78175e94b059fb",
+          "ID": "9ece200223fb",
+          "MemPerc": "0.36%",
+          "MemUsage": "19.35MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-redis-gene-1",
+          "NetIO": "810MB / 200MB",
+          "PIDs": "6"
+        }
+      ],
+      "note": "Post-operation snapshots, not peak per-request."
+    }
+  },
+  {
+    "size": 10000,
+    "role": "normal",
+    "scanSeconds": [
+      6.768540150000263,
+      4.493853677999141
+    ],
+    "medianSeconds": 5.631196913999702,
+    "medianReadsPerSecond": 88791.07011103652,
+    "resources": {
+      "redis": {
+        "used_memory": "6840240",
+        "used_memory_rss": "16179200",
+        "used_memory_peak": "47626320",
+        "maxmemory": "536870912",
+        "maxmemory_policy": "noeviction"
+      },
+      "dbsize": 21851,
+      "dockerStats": [
+        {
+          "BlockIO": "160MB / 184kB",
+          "CPUPerc": "0.57%",
+          "Container": "9fbcf4ddb400efeb895ceb4ff48eac805a9d071f362aac07b6afd953a8578464",
+          "ID": "9fbcf4ddb400",
+          "MemPerc": "8.69%",
+          "MemUsage": "467MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-app-1",
+          "NetIO": "5.3GB / 835MB",
+          "PIDs": "49"
+        },
+        {
+          "BlockIO": "326MB / 183MB",
+          "CPUPerc": "6.29%",
+          "Container": "ff9e68d39bf3580143eb7b43cab8a8ddca85d09742d47c88dcbf3e47ee9ef32c",
+          "ID": "ff9e68d39bf3",
+          "MemPerc": "13.15%",
+          "MemUsage": "706.5MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-keycloak-1",
+          "NetIO": "20.8kB / 18.5kB",
+          "PIDs": "42"
+        },
+        {
+          "BlockIO": "31.9MB / 92.4MB",
+          "CPUPerc": "0.26%",
+          "Container": "9ece200223fb0f9d7ebfd3fa14fdd3850fc64e5378dc72301c78175e94b059fb",
+          "ID": "9ece200223fb",
+          "MemPerc": "0.30%",
+          "MemUsage": "16.36MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-redis-gene-1",
+          "NetIO": "816MB / 203MB",
+          "PIDs": "6"
+        }
+      ],
+      "note": "Post-operation snapshots, not peak per-request."
+    }
+  },
+  {
+    "size": 100000,
+    "role": "tumor",
+    "scanSeconds": [
+      6.411565039999914,
+      6.676393763000306
+    ],
+    "medianSeconds": 6.54397940150011,
+    "medianReadsPerSecond": 76406.10847359673,
+    "resources": {
+      "redis": {
+        "used_memory": "45672232",
+        "used_memory_rss": "55652352",
+        "used_memory_peak": "47901496",
+        "maxmemory": "536870912",
+        "maxmemory_policy": "noeviction"
+      },
+      "dbsize": 217068,
+      "dockerStats": [
+        {
+          "BlockIO": "160MB / 197kB",
+          "CPUPerc": "0.56%",
+          "Container": "9fbcf4ddb400efeb895ceb4ff48eac805a9d071f362aac07b6afd953a8578464",
+          "ID": "9fbcf4ddb400",
+          "MemPerc": "8.78%",
+          "MemUsage": "471.8MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-app-1",
+          "NetIO": "5.71GB / 896MB",
+          "PIDs": "49"
+        },
+        {
+          "BlockIO": "326MB / 183MB",
+          "CPUPerc": "0.56%",
+          "Container": "ff9e68d39bf3580143eb7b43cab8a8ddca85d09742d47c88dcbf3e47ee9ef32c",
+          "ID": "ff9e68d39bf3",
+          "MemPerc": "13.14%",
+          "MemUsage": "706.3MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-keycloak-1",
+          "NetIO": "20.8kB / 18.5kB",
+          "PIDs": "43"
+        },
+        {
+          "BlockIO": "32MB / 131MB",
+          "CPUPerc": "0.24%",
+          "Container": "9ece200223fb0f9d7ebfd3fa14fdd3850fc64e5378dc72301c78175e94b059fb",
+          "ID": "9ece200223fb",
+          "MemPerc": "0.98%",
+          "MemUsage": "52.85MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-redis-gene-1",
+          "NetIO": "876MB / 227MB",
+          "PIDs": "7"
+        }
+      ],
+      "note": "Post-operation snapshots, not peak per-request."
+    }
+  },
+  {
+    "size": 100000,
+    "role": "normal",
+    "scanSeconds": [
+      6.70967959599875,
+      6.268985007998708
+    ],
+    "medianSeconds": 6.489332301998729,
+    "medianReadsPerSecond": 77049.52940166107,
+    "resources": {
+      "redis": {
+        "used_memory": "45672232",
+        "used_memory_rss": "54398976",
+        "used_memory_peak": "47901496",
+        "maxmemory": "536870912",
+        "maxmemory_policy": "noeviction"
+      },
+      "dbsize": 217068,
+      "dockerStats": [
+        {
+          "BlockIO": "160MB / 197kB",
+          "CPUPerc": "0.49%",
+          "Container": "9fbcf4ddb400efeb895ceb4ff48eac805a9d071f362aac07b6afd953a8578464",
+          "ID": "9fbcf4ddb400",
+          "MemPerc": "8.77%",
+          "MemUsage": "471.3MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-app-1",
+          "NetIO": "6.09GB / 931MB",
+          "PIDs": "49"
+        },
+        {
+          "BlockIO": "326MB / 183MB",
+          "CPUPerc": "7.20%",
+          "Container": "ff9e68d39bf3580143eb7b43cab8a8ddca85d09742d47c88dcbf3e47ee9ef32c",
+          "ID": "ff9e68d39bf3",
+          "MemPerc": "13.14%",
+          "MemUsage": "706.4MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-keycloak-1",
+          "NetIO": "21.6kB / 20.1kB",
+          "PIDs": "43"
+        },
+        {
+          "BlockIO": "32MB / 154MB",
+          "CPUPerc": "51.35%",
+          "Container": "9ece200223fb0f9d7ebfd3fa14fdd3850fc64e5378dc72301c78175e94b059fb",
+          "ID": "9ece200223fb",
+          "MemPerc": "0.99%",
+          "MemUsage": "53MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-redis-gene-1",
+          "NetIO": "910MB / 237MB",
+          "PIDs": "7"
+        }
+      ],
+      "note": "Post-operation snapshots, not peak per-request."
+    }
+  }
+]

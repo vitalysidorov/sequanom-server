@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "data_scope": "public cell-line reference material and deterministic synthetic data; no patient samples",
+  "clinvar_release": "20261208 GRCh38 archive; MD5 9ffe0ba7ba1cfcd6081e6c8afebdc994",
+  "seqc2_truth_release": "v1.2.1 GRCh38",
+  "files": {
+    "fixtures/SRR8955957.xml": {
+      "bytes": 2103,
+      "sha256": "da8c1f649049de4aec3dd633568e93a3d3e8085d1c2960208fc7ebdf944710b1"
+    },
+    "fixtures/SRR8955958.xml": {
+      "bytes": 2103,
+      "sha256": "546b5226e9c7b8cc92979808d720af64a848a1b702e06b88249b43d9872a3147"
+    },
+    "fixtures/catalog_selection.json": {
+      "bytes": 729,
+      "sha256": "351333628fe619f190f20243d6f716ec76b3045eefa3c2e9b43909ff4688a54f"
+    },
+    "fixtures/catalog_selection_100000.json": {
+      "bytes": 663,
+      "sha256": "45b43ee929fc266782f9dfca7455c7a7bf457c32ee07cf650d8bfe016351ccaf"
+    },
+    "fixtures/clinvar_header.txt": {
+      "bytes": 6407,
+      "sha256": "d55fe8c1c007d55dfa18faa119928324836f76ccf57e1f8300666e266c85d99e"
+    },
+    "fixtures/comparison_input_manifest.json": {
+      "bytes": 888,
+      "sha256": "a4c4403034de5ca61169f6cada1707b4dff2dd5ed1cd2c5b3eaa55e7cc50d952"
+    },
+    "fixtures/ena_runs.tsv": {
+      "bytes": 80447,
+      "sha256": "c77cc7fc77cee9dff26303ca4d0eb96a8cca9829071081188e71c70e716a2ede"
+    },
+    "fixtures/replicate1_manifest.json": {
+      "bytes": 1609,
+      "sha256": "4f8be2c3b7ed8809347108f01b1f55635c2c7b2b1e5c827c18fe1776343ef688"
+    },
+    "fixtures/replicate2_coverage_summary.json": {
+      "bytes": 274,
+      "sha256": "698cff124047f2d239df3bbfdf892d335eb01663d518172dca6980ba8a1123f2"
+    },
+    "fixtures/synthetic_truth.json": {
+      "bytes": 742,
+      "sha256": "d48b8b0554f2ad30dafd5cb57747872d3fe246cab811b04696d24aa1af7a8c21"
+    },
+    "prepared/infra/mixed_catalog.tsv": {
+      "bytes": 9635,
+      "sha256": "d35275c80a817e251f564ca6c0a8cd9520e383b26a93180939b444e7d9ca75b7"
+    },
+    "prepared/infra/synthetic_10000.fastq": {
+      "bytes": 3138890,
+      "sha256": "ff3dc3062fbf0fb8b3a3a2acdc675a00b9cf0d038b8c160350127396e8ab0620"
+    },
+    "prepared/infra/synthetic_targets.tsv": {
+      "bytes": 5842,
+      "sha256": "dca1dfd0d50d63ebad82ec0a34831d2b5faffd2f4baddf3d47a39405e05316e3"
+    },
+    "prepared/infra/tumor10k_R1.fastq.gz": {
+      "bytes": 713308,
+      "sha256": "bcac8f66816d614ebff2603959e3204bf487d932277a989b1aa822eecf7d91b8"
+    },
+    "prepared/infra/tumor10k_R2.fastq.gz": {
+      "bytes": 740594,
+      "sha256": "2bd559394c4f98901dfff591c3fd4c87a435d89d645a40984690203558aad2bc"
+    },
+    "prepared/infra/tumor1k_R1.fastq.gz": {
+      "bytes": 80558,
+      "sha256": "4510f5a09a337ebcbdf756063f95fe2f36b385ca086496645a44a6810f362a23"
+    },
+    "prepared/infra/tumor1k_R2.fastq.gz": {
+      "bytes": 75474,
+      "sha256": "48ff97423d01bf97910d706b8016b6dc805f5f18e99f7809ae87327f3f99404f"
+    },
+    "prepared/replicate1/coverage.tsv": {
+      "bytes": 3111,
+      "sha256": "fe39c55da9f59bbb3347adfa73eacdf63abbda3dad5adf44534cb6f8e9aee690"
+    },
+    "prepared/replicate1/coverage_q25.tsv": {
+      "bytes": 4819,
+      "sha256": "c5cb898e92f7e679678ce9315c5884b7e8b8f596b44ec6a5b00c26097b08e90c"
+    },
+    "prepared/replicate1/manifest.json": {
+      "bytes": 1609,
+      "sha256": "4f8be2c3b7ed8809347108f01b1f55635c2c7b2b1e5c827c18fe1776343ef688"
+    },
+    "prepared/replicate1/mutscan_real.csv": {
+      "bytes": 2360,
+      "sha256": "38f945356efe3af04544a3fb3edaa3adffb164b09ffcca6e6ba4279fcb4f314b"
+    },
+    "prepared/replicate1/mutscan_synthetic.csv": {
+      "bytes": 3569,
+      "sha256": "22b1bcf786f06e127322a8cc9b0b35dcdf3f9d36f634288bc84649cb59e35733"
+    },
+    "prepared/replicate1/normal.fastq": {
+      "bytes": 74055304,
+      "sha256": "8e55eca3690be5422fb6fef84f885fd053a5da69f1d0f75c8172a42e85511961"
+    },
+    "prepared/replicate1/normal_R1.fastq.gz": {
+      "bytes": 7045569,
+      "sha256": "38acbc2ffeac7dbb1bcbfe189ce4513e5db2633c1b96318c1a5eea38d7dc0197",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/006/SRR8955956/SRR8955956_1.fastq.gz",
+      "run": "SRR8955956",
+      "role": "normal",
+      "mate": 1,
+      "pairs": 100000,
+      "gzip_level": 9,
+      "gzip_mtime": 0,
+      "decoded_sha256": "9795af26bfde09db17da52617246aa3a5fda54ad787b52212b5d500919a8cae6",
+      "first10_decoded_sha256": "04480082c11c5acaae9d83e146bbb6041e0236620a20772386736dcf40bbde73"
+    },
+    "prepared/replicate1/normal_R2.fastq.gz": {
+      "bytes": 7329610,
+      "sha256": "963699127383562284568a3f2a5f5dd4e37717b31c6ab78895c73fde8ec413c0",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/006/SRR8955956/SRR8955956_2.fastq.gz",
+      "run": "SRR8955956",
+      "role": "normal",
+      "mate": 2,
+      "pairs": 100000,
+      "gzip_level": 9,
+      "gzip_mtime": 0,
+      "decoded_sha256": "9dab94fc21bc307646f1885bc4ed3409bdaf539cab9cd7417304700e331d5a3b",
+      "first10_decoded_sha256": "9f5d14ab8de71af0cfbf0fe0d8e81ee38441a6be16e8d1e0177bad8a1621692d"
+    },
+    "prepared/replicate1/synthetic_10000.fastq": {
+      "bytes": 3138890,
+      "sha256": "ff3dc3062fbf0fb8b3a3a2acdc675a00b9cf0d038b8c160350127396e8ab0620"
+    },
+    "prepared/replicate1/synthetic_2000.fastq": {
+      "bytes": 626890,
+      "sha256": "1121f708af6afb1abfaee4fe09b21042f5b485daf0bc066962513116c2e981dc"
+    },
+    "prepared/replicate1/synthetic_targets.tsv": {
+      "bytes": 5842,
+      "sha256": "dca1dfd0d50d63ebad82ec0a34831d2b5faffd2f4baddf3d47a39405e05316e3"
+    },
+    "prepared/replicate1/synthetic_truth.json": {
+      "bytes": 742,
+      "sha256": "d48b8b0554f2ad30dafd5cb57747872d3fe246cab811b04696d24aa1af7a8c21"
+    },
+    "prepared/replicate1/targets.tsv": {
+      "bytes": 3843,
+      "sha256": "aebf17a85bd24913757558ade48137c14b63127a1b7e79340971ca30971c04b6"
+    },
+    "prepared/replicate1/truth.tsv": {
+      "bytes": 1282,
+      "sha256": "1a1504940fa2966bb3b89af4f6a2d329a4fe352df0e6b30bc513e94d67c940d9"
+    },
+    "prepared/replicate1/tumor.fastq": {
+      "bytes": 74047136,
+      "sha256": "63b1b4bfad748f7c86e7c2a4bc4ee722eaa490d2c61a7e4edcd0cc356bd602da"
+    },
+    "prepared/replicate1/tumor_R1.fastq.gz": {
+      "bytes": 7062470,
+      "sha256": "e9330f6a163d2bdbf06225be3fbd8657cb614415d4ef88a77ff4ff8e05571e89",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/005/SRR8955955/SRR8955955_1.fastq.gz",
+      "run": "SRR8955955",
+      "role": "tumor",
+      "mate": 1,
+      "pairs": 100000,
+      "gzip_level": 9,
+      "gzip_mtime": 0,
+      "decoded_sha256": "0f2920fc3957f86d9697258bee316af35d23ed2536cf19860bf3f014f37f7700",
+      "first10_decoded_sha256": "06df78ae7051ea7d06e12e53f9769658a5f7cafead5b3aa43c43c9243aed7f7f"
+    },
+    "prepared/replicate1/tumor_R2.fastq.gz": {
+      "bytes": 7453278,
+      "sha256": "0618031b9be00db3498f085a06473673834d8e1ba8cd1536ce7ee4cbc3acb85c",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/005/SRR8955955/SRR8955955_2.fastq.gz",
+      "run": "SRR8955955",
+      "role": "tumor",
+      "mate": 2,
+      "pairs": 100000,
+      "gzip_level": 9,
+      "gzip_mtime": 0,
+      "decoded_sha256": "93c42bd0ad30b16bac5353d963079844d73cf05f679e006360a4de9946b18efb",
+      "first10_decoded_sha256": "a4e9bf792afbc33565ebdf6d8c31b5c96fdc2ed79174df56a08064e35ebcbb97"
+    },
+    "prepared/replicate2/catalog_1000.tsv": {
+      "bytes": 145911,
+      "sha256": "80f3400c4170e3a823b8b73250ab5a346e4691659f6c1c4d59e9e2025fe2c3fc"
+    },
+    "prepared/replicate2/catalog_10000.tsv": {
+      "bytes": 1458678,
+      "sha256": "bcf82f9bc5c3381d4e24f8675bc71ed42761bbbc1d850982bc6dd0e476cbd94a"
+    },
+    "prepared/replicate2/catalog_100000.tsv": {
+      "bytes": 14586140,
+      "sha256": "80d1467d5500ff376341114335028994765ec43bfe506dec5a9c6f6d90dd547e"
+    },
+    "prepared/replicate2/catalog_100000_provenance.tsv": {
+      "bytes": 5369595,
+      "sha256": "2757a25d12d6ae5e436bf25aee62a2e964a31898727a53d6d066ff71555fbfb6"
+    },
+    "prepared/replicate2/catalog_10000_provenance.tsv": {
+      "bytes": 537442,
+      "sha256": "50174a2c60bb4c2e8d77154c66e5c120de7ba4b6c3f5f15fe01e89bc102fcc2e"
+    },
+    "prepared/replicate2/catalog_1000_provenance.tsv": {
+      "bytes": 54138,
+      "sha256": "c1edc29ce830792a14dde07fd540a3e21dda655eb9f2a6475c33f63fa0b8433b"
+    },
+    "prepared/replicate2/catalog_selection.json": {
+      "bytes": 729,
+      "sha256": "351333628fe619f190f20243d6f716ec76b3045eefa3c2e9b43909ff4688a54f"
+    },
+    "prepared/replicate2/catalog_selection_100000.json": {
+      "bytes": 663,
+      "sha256": "45b43ee929fc266782f9dfca7455c7a7bf457c32ee07cf650d8bfe016351ccaf"
+    },
+    "prepared/replicate2/clinvar_header.txt": {
+      "bytes": 6407,
+      "sha256": "d55fe8c1c007d55dfa18faa119928324836f76ccf57e1f8300666e266c85d99e"
+    },
+    "prepared/replicate2/comparison_input_manifest.json": {
+      "bytes": 888,
+      "sha256": "a4c4403034de5ca61169f6cada1707b4dff2dd5ed1cd2c5b3eaa55e7cc50d952"
+    },
+    "prepared/replicate2/coverage_q25.tsv": {
+      "bytes": 3161,
+      "sha256": "ec4e0ecee9e4b7a9f619581a914716b66902074cb0e58c9e17fd9afe32409d54"
+    },
+    "prepared/replicate2/coverage_q25_100000.tsv": {
+      "bytes": 3161,
+      "sha256": "ec4e0ecee9e4b7a9f619581a914716b66902074cb0e58c9e17fd9afe32409d54"
+    },
+    "prepared/replicate2/coverage_summary.json": {
+      "bytes": 274,
+      "sha256": "698cff124047f2d239df3bbfdf892d335eb01663d518172dca6980ba8a1123f2"
+    },
+    "prepared/replicate2/coverage_summary_100000.json": {
+      "bytes": 274,
+      "sha256": "698cff124047f2d239df3bbfdf892d335eb01663d518172dca6980ba8a1123f2"
+    },
+    "prepared/replicate2/mutscan_1000.csv": {
+      "bytes": 88910,
+      "sha256": "b00bf6850d71c2473b378c7e63e798f2af5908c095e35aecb9b00c28dd4ab1a4"
+    },
+    "prepared/replicate2/mutscan_10000.csv": {
+      "bytes": 888677,
+      "sha256": "1884e55e7d86ac02c226dfeab028df968963e8117bb8b6019de802427cf57d2f"
+    },
+    "prepared/replicate2/mutscan_100000.csv": {
+      "bytes": 8886139,
+      "sha256": "1bd0f562937bb4af1eb672d72deb69155de60be0bf65bf9d9260244bf5b6b0b0"
+    },
+    "prepared/replicate2/mutscan_26.csv": {
+      "bytes": 2360,
+      "sha256": "38f945356efe3af04544a3fb3edaa3adffb164b09ffcca6e6ba4279fcb4f314b"
+    },
+    "prepared/replicate2/normal.fastq": {
+      "bytes": 185458236,
+      "sha256": "abd0ffeeb2f2a8b6e10a0c58e016b370a6c0fb60ecf0435227ba60515c6a07ec"
+    },
+    "prepared/replicate2/normal_R1.fastq.gz": {
+      "bytes": 20967051,
+      "sha256": "be741292d62fd3d97df2ccb471f67eb84f99d3a1079d0e44023566036600ddb6",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/008/SRR8955958/SRR8955958_1.fastq.gz",
+      "run": "SRR8955958",
+      "role": "normal",
+      "mate": 1,
+      "pairs": 250000,
+      "gzip_level": 4,
+      "gzip_mtime": 0,
+      "decoded_sha256": "6f650bc2d2a76dc96a6163d07ca62552e766e4b8fac08bc9b67514cb82e3bf7a",
+      "first10_decoded_sha256": "9c6b4e77b06dfb9e0f1d1f71d9a5616c68fd07a1c865f821588375cff878efb3"
+    },
+    "prepared/replicate2/normal_R2.fastq.gz": {
+      "bytes": 22737550,
+      "sha256": "f4989132b80fbbda397360fa4683ef4d409ea5f291735363a32787a3aa2188ec",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/008/SRR8955958/SRR8955958_2.fastq.gz",
+      "run": "SRR8955958",
+      "role": "normal",
+      "mate": 2,
+      "pairs": 250000,
+      "gzip_level": 4,
+      "gzip_mtime": 0,
+      "decoded_sha256": "65cecd015010a3540efcf9ce33835a66996a9530fb4183693e21440fde77600c",
+      "first10_decoded_sha256": "b3708237823d7a35b795221a665916f0f5644bcba2e67a523b5d0ff8b3a32b41"
+    },
+    "prepared/replicate2/oracle_10000.tsv": {
+      "bytes": 1445995,
+      "sha256": "007fd46395a1042053df38bed7d27ea1617a146c41a4be03f3ef23f1a887bf50"
+    },
+    "prepared/replicate2/oracle_100000.tsv": {
+      "bytes": 14468082,
+      "sha256": "f7213991d1a4f28b49756b61e4477a5c24c49312c7badfb3a4ccd564dd83ec9d"
+    },
+    "prepared/replicate2/targets.tsv": {
+      "bytes": 3843,
+      "sha256": "aebf17a85bd24913757558ade48137c14b63127a1b7e79340971ca30971c04b6"
+    },
+    "prepared/replicate2/truth.tsv": {
+      "bytes": 1282,
+      "sha256": "1a1504940fa2966bb3b89af4f6a2d329a4fe352df0e6b30bc513e94d67c940d9"
+    },
+    "prepared/replicate2/tumor.fastq": {
+      "bytes": 185428144,
+      "sha256": "9ee70b4a6cb3a48af1426314827ab7327c53afa209b76ca12de12e834d359c28"
+    },
+    "prepared/replicate2/tumor_R1.fastq.gz": {
+      "bytes": 20965099,
+      "sha256": "accd302e1320f71e5ffe2224d36d4d8a7595b4b4e47da79ac0bbeafe2698728b",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/007/SRR8955957/SRR8955957_1.fastq.gz",
+      "run": "SRR8955957",
+      "role": "tumor",
+      "mate": 1,
+      "pairs": 250000,
+      "gzip_level": 4,
+      "gzip_mtime": 0,
+      "decoded_sha256": "57a90620d2eb1c2e5ca8156c8ea08f86199dfe60462b970f608e383da29f35a7",
+      "first10_decoded_sha256": "e1e09b66e4e7449f1142668bfc7ecbcffc935782d330c73714b1ca887fc6d349"
+    },
+    "prepared/replicate2/tumor_R2.fastq.gz": {
+      "bytes": 21978308,
+      "sha256": "3f6f5ff993f50f217216ae5b3818e79878c7167f4cf472ce9e99f33724723617",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/007/SRR8955957/SRR8955957_2.fastq.gz",
+      "run": "SRR8955957",
+      "role": "tumor",
+      "mate": 2,
+      "pairs": 250000,
+      "gzip_level": 4,
+      "gzip_mtime": 0,
+      "decoded_sha256": "6c811e02fa54a4067008e907c8d4fe3352d1e510c6bd1eb467d1b8e958f27279",
+      "first10_decoded_sha256": "b573eea8fbb16c3d49bd2e06f1ae0e96239baeb85b89395df2ac5e666cb67f97"
+    },
+    "prepared/seed/synthetic_200.fastq": {
+      "bytes": 62490,
+      "sha256": "7d556e539a2e0ef0899807667252a71ee115b658ced26e489769831725b80561"
+    },
+    "prepared/seed/synthetic_targets.tsv": {
+      "bytes": 181050,
+      "sha256": "df68971c2bd47d73ec9b7fd573b27b3615ae60da79a4bc494cd5d6e97f993e0e"
+    },
+    "sources/AmpliSeqValidation.tar.gz": {
+      "bytes": 3938434,
+      "sha256": "703e3dc56aef4e12c880ff67cd79fb444e097af997b750e17f36df4dccc857a9",
+      "url": "https://drive.usercontent.google.com/download?id=11sDkBGnlP1L_qtkDqfAf6OrZ1Tx09RvJ&export=download&confirm=t",
+      "source_page": "https://drive.google.com/file/d/11sDkBGnlP1L_qtkDqfAf6OrZ1Tx09RvJ/view"
+    },
+    "sources/chr17.fa.gz": {
+      "bytes": 25930986,
+      "sha256": "9acaede8d9b0a190489b49ebf38063bc69897c0d5f125c7549a6f7ee91a0b3c0",
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr17.fa.gz"
+    },
+    "sources/chr19.fa.gz": {
+      "bytes": 17916986,
+      "sha256": "e56423c5fb8d06fd34f6c9ddd7b7cb40aa97cd73c8f3e5b6a3a41ea4556cd4e8",
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr19.fa.gz"
+    },
+    "sources/chr22.fa.gz": {
+      "bytes": 12255678,
+      "sha256": "05f9d97d6fbfd08a44ca45b50837ca2ae9c471f35ba79dffec04d2cb5eaaf695",
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr22.fa.gz"
+    },
+    "sources/clinvar_20261208.vcf.gz": {
+      "bytes": 201871243,
+      "sha256": "cfdad8dd8215e51d385a34184fd20699dc840924182c14224bdf66d572e295e6",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/2026/clinvar_20261208.vcf.gz"
+    },
+    "sources/clinvar_20261208.vcf.gz.md5": {
+      "bytes": 132,
+      "sha256": "b350a1cd61e1c57a5eed84a57b3b75a712e172b51788ed7bd47167c186c1080f",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/2026/clinvar_20261208.vcf.gz.md5"
+    },
+    "sources/orthogonal_SNV.tsv": {
+      "bytes": 60573,
+      "sha256": "ca480c24a9954a7f1b89fbbb87c7873e6a221b493c0b05b8b96532c692cc0540",
+      "archive_member": "AmpliSeq.SNV.ValidationAnnotation.tsv"
+    },
+    "sources/truth.vcf.gz": {
+      "bytes": 4818105,
+      "sha256": "0c49f7e1519fc7860b773f79bdcf07453fe4def8303707f34542471d92494c9d",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/seqc/Somatic_Mutation_WG/release/v1.2.1/high-confidence_sSNV_in_HC_regions_v1.2.1.vcf.gz"
+    },
+    "sources/truth_release_README.md": {
+      "bytes": 985,
+      "sha256": "9b5ebabb9401f8198779aaca3fb6e9c6f80e353c48a115e6c81f8a14a5f7165f",
+      "optional": true,
+      "source_page": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/seqc/Somatic_Mutation_WG/release/v1.2.1/"
+    },
+    "sources/tools/k3d-linux-amd64": {
+      "bytes": 24887458,
+      "sha256": "06d8f25bc3a971c4eb29e0ff08429b180402db0f4dec838c9eac427e296800a0",
+      "url": "https://github.com/k3d-io/k3d/releases/download/v5.9.0/k3d-linux-amd64",
+      "optional": true,
+      "version": "v5.9.0 linux amd64"
+    },
+    "prepared/infra/k8s_expanded_catalog.tsv": {
+      "bytes": 184843,
+      "sha256": "a4d531e04bf0cb3cec76d99e4254180a43716bdb52bb5c8dba9f8f211bd91417"
+    },
+    "fixtures/mutscan-conda-explicit.txt": {
+      "bytes": 491,
+      "sha256": "907de4dee42245f275eedb685a31db040dbb5b2d5693c1fabefc87093cb785a5"
+    }
+  },
+  "mutscan": {
+    "version": "1.14.1=h5ca1c30_0",
+    "platform": "linux-64",
+    "binary_sha256": "93653dfeef605b7de00af0f65284ece0924554a641e4471dd510e0065ba613e3",
+    "package_sha256": "d24da1f67d51d9bce189d536bad2af09d9cf1301061ca978b6c504f2f4af4e60",
+    "source_tag": "https://github.com/OpenGene/MutScan/tree/v1.14.1",
+    "conda_explicit": "fixtures/mutscan-conda-explicit.txt"
+  },
+  "gzip_runtime": "CPython 3.10.6, zlib 1.2.11, gzip.GzipFile(filename=\"\",mtime=0): level 9 replicate1 and derived infra prefixes, level 4 replicate2"
+}

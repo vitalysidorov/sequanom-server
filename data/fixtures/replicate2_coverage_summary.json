@@ -1,0 +1,22 @@
+{
+  "tumor": {
+    "0": {
+      "total": 5,
+      "assessable": 3
+    },
+    "1": {
+      "total": 21,
+      "assessable": 19
+    }
+  },
+  "normal": {
+    "0": {
+      "total": 26,
+      "assessable": 25
+    },
+    "1": {
+      "total": 0,
+      "assessable": 0
+    }
+  }
+}

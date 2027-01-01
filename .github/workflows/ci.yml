@@ -1,0 +1,81 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+          cache-dependency-path: backend/pom.xml
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '22'
+      - name: Install checksum-pinned security tools
+        run: bash scripts/security_ci.sh install "$RUNNER_TEMP/sequanom-tools"
+      - name: Lint workflow
+        run: '"$RUNNER_TEMP/sequanom-tools/actionlint" -color'
+      - name: Scan tracked source and Git history for secrets
+        run: bash scripts/security_ci.sh secrets "$RUNNER_TEMP/sequanom-tools" dist/security-ci
+      - name: Build patched Redis container
+        run: docker build --pull -t sequanom-redis:ci docker/redis
+      - name: Run unit and integration tests
+        env:
+          TEST_REDIS_IMAGE: sequanom-redis:ci
+        run: bash scripts/test.sh
+      - name: Build container
+        run: docker build --pull -t sequanom:ci .
+      - name: Generate SBOMs and run vulnerability and configuration gates
+        run: bash scripts/security_ci.sh scan "$RUNNER_TEMP/sequanom-tools" dist/security-ci
+      - name: Upload security inventories and reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: security-reports
+          path: dist/security-ci/
+          retention-days: 14
+          if-no-files-found: warn
+      - name: Package tagged source release
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          test "$GITHUB_REF_NAME" = "$(python3 -c 'from scripts.package_source import VERSION; print(VERSION)')"
+          python3 scripts/package_source.py
+          cd dist
+          sha256sum "sequanom-server-$GITHUB_REF_NAME-source.zip" > SHA256SUMS.txt
+      - name: Upload source release archive
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: sequanom-server-source-release
+          path: |
+            dist/*-source.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: test-reports
+          path: |
+            backend/target/surefire-reports/
+            backend/target/failsafe-reports/
+          if-no-files-found: warn

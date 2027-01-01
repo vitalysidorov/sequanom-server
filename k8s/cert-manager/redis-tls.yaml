@@ -1,0 +1,73 @@
+apiVersion: cert-manager.io/v1
+kind: Issuer
+metadata:
+  name: redis-selfsigned-bootstrap
+  namespace: sequanom
+spec:
+  selfSigned: {}
+---
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: redis-private-ca
+  namespace: sequanom
+spec:
+  isCA: true
+  commonName: SequAnom Redis private CA
+  secretName: redis-private-ca
+  duration: 87600h
+  renewBefore: 720h
+  issuerRef:
+    name: redis-selfsigned-bootstrap
+    kind: Issuer
+---
+apiVersion: cert-manager.io/v1
+kind: Issuer
+metadata:
+  name: redis-private-ca
+  namespace: sequanom
+spec:
+  ca:
+    secretName: redis-private-ca
+---
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: redis-server
+  namespace: sequanom
+spec:
+  secretName: redis-server-tls
+  dnsNames:
+    - redis-gene
+    - redis-gene.sequanom
+    - redis-gene.sequanom.svc
+    - redis-gene.sequanom.svc.cluster.local
+  usages:
+    - server auth
+    - digital signature
+    - key encipherment
+  privateKey:
+    encoding: PKCS8
+    rotationPolicy: Always
+  issuerRef:
+    name: redis-private-ca
+    kind: Issuer
+---
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: redis-client
+  namespace: sequanom
+spec:
+  secretName: redis-client-tls
+  commonName: sequanom-app
+  usages:
+    - client auth
+    - digital signature
+    - key encipherment
+  privateKey:
+    encoding: PKCS8
+    rotationPolicy: Always
+  issuerRef:
+    name: redis-private-ca
+    kind: Issuer

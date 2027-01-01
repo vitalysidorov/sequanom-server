@@ -1,0 +1,32 @@
+services:
+  keycloak:
+    profiles: ["auth"]
+  redis-gene:
+    entrypoint: !reset null
+    ports:
+      - "127.0.0.1:16389:6379"
+    volumes: !override
+      - gene-data:/data
+    environment: !reset {}
+    command: >-
+      redis-server
+      --appendonly yes
+      --save 60 1000
+      --maxmemory 512mb
+      --maxmemory-policy noeviction
+      --io-threads 1
+      --io-threads-do-reads no
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli ping | grep -qx PONG"]
+  app:
+    environment:
+      SEQUANOM_AUTH_ENABLED: "false"
+      SEQUANOM_AUTH_MODE: "benchmark"
+      SPRING_DATA_REDIS_GENE_USERNAME: ""
+      SPRING_DATA_REDIS_GENE_PASSWORD: ""
+      SEQUANOM_LIMIT_CONCURRENT_SCANS: "16"
+      MANAGEMENT_HEALTH_REDIS_ENABLED: "false"
+      MANAGEMENT_ENDPOINT_HEALTH_GROUP_READINESS_INCLUDE: "readinessState"
+    depends_on: !override
+      redis-gene:
+        condition: service_healthy

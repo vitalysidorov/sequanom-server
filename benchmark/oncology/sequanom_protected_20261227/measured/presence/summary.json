@@ -1,0 +1,58 @@
+[
+  {
+    "sample": "synthetic_2000",
+    "reads": 2000,
+    "presenceEnabled": true,
+    "repeats": 3,
+    "medianWallSeconds": 0.04386076199989475,
+    "readsPerSecond": 45598.84299330685,
+    "medianRedisLookups": 146,
+    "allWallSeconds": [
+      0.07584406800015131,
+      0.038672124999720836,
+      0.04386076199989475
+    ]
+  },
+  {
+    "sample": "synthetic_2000",
+    "reads": 2000,
+    "presenceEnabled": false,
+    "repeats": 3,
+    "medianWallSeconds": 3.3796148559995345,
+    "readsPerSecond": 591.7834088252912,
+    "medianRedisLookups": 238117,
+    "allWallSeconds": [
+      3.3796148559995345,
+      3.117808689999947,
+      3.5864457470015623
+    ]
+  },
+  {
+    "sample": "synthetic_10000",
+    "reads": 10000,
+    "presenceEnabled": true,
+    "repeats": 3,
+    "medianWallSeconds": 0.11512456700074836,
+    "readsPerSecond": 86862.43310634988,
+    "medianRedisLookups": 172,
+    "allWallSeconds": [
+      0.12947369500034256,
+      0.11103200199977437,
+      0.11512456700074836
+    ]
+  },
+  {
+    "sample": "synthetic_10000",
+    "reads": 10000,
+    "presenceEnabled": false,
+    "repeats": 3,
+    "medianWallSeconds": 16.92620539699965,
+    "readsPerSecond": 590.7998730638474,
+    "medianRedisLookups": 1199139,
+    "allWallSeconds": [
+      16.92620539699965,
+      15.942800309998347,
+      18.474505068001235
+    ]
+  }
+]

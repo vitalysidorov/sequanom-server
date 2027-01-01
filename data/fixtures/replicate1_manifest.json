@@ -1,0 +1,55 @@
+{
+  "files": [
+    {
+      "sample": "synthetic_2000",
+      "records": 2000,
+      "bytes": 626890,
+      "sha256": "1121f708af6afb1abfaee4fe09b21042f5b485daf0bc066962513116c2e981dc",
+      "minReadLength": 150,
+      "maxReadLength": 150
+    },
+    {
+      "sample": "synthetic_10000",
+      "records": 10000,
+      "bytes": 3138890,
+      "sha256": "ff3dc3062fbf0fb8b3a3a2acdc675a00b9cf0d038b8c160350127396e8ab0620",
+      "minReadLength": 150,
+      "maxReadLength": 150
+    },
+    {
+      "sample": "tumor",
+      "records": 200000,
+      "bytes": 74047136,
+      "sha256": "63b1b4bfad748f7c86e7c2a4bc4ee722eaa490d2c61a7e4edcd0cc356bd602da",
+      "minReadLength": 151,
+      "maxReadLength": 151
+    },
+    {
+      "sample": "normal",
+      "records": 200000,
+      "bytes": 74055304,
+      "sha256": "8e55eca3690be5422fb6fef84f885fd053a5da69f1d0f75c8172a42e85511961",
+      "minReadLength": 151,
+      "maxReadLength": 151
+    }
+  ],
+  "catalogs": {
+    "synthetic_targets.tsv": {
+      "bytes": 5842,
+      "sha256": "dca1dfd0d50d63ebad82ec0a34831d2b5faffd2f4baddf3d47a39405e05316e3"
+    },
+    "mutscan_synthetic.csv": {
+      "bytes": 3569,
+      "sha256": "22b1bcf786f06e127322a8cc9b0b35dcdf3f9d36f634288bc84649cb59e35733"
+    },
+    "targets.tsv": {
+      "bytes": 3843,
+      "sha256": "aebf17a85bd24913757558ade48137c14b63127a1b7e79340971ca30971c04b6"
+    },
+    "mutscan_real.csv": {
+      "bytes": 2360,
+      "sha256": "38f945356efe3af04544a3fb3edaa3adffb164b09ffcca6e6ba4279fcb4f314b"
+    }
+  },
+  "pairMode": "primary single-end concatenation: every R1 record followed by every R2 record"
+}

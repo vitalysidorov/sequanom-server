@@ -1,0 +1,106 @@
+{
+  "databaseSlot": "green",
+  "databaseGeneration": 15,
+  "indexedTargets": 13,
+  "readsProcessed": 500000,
+  "eligibleReads": 500000,
+  "candidatePairs": 416,
+  "redisBucketLookups": 415,
+  "bucketPrecheckEnabled": true,
+  "bucketPresenceBits": 1048576,
+  "bucketPresenceHashes": 3,
+  "bucketPresenceVersion": "v3",
+  "scanMs": 4327,
+  "minAltReads": 3,
+  "minBasePhred": 25,
+  "scanBatchSize": 128,
+  "scanParallelism": 4,
+  "interpretation": "Research-only read evidence for known variants; targets not listed are unobserved, not negative. No somatic classification or diagnosis.",
+  "evidence": [
+    {
+      "variantId": "chr10:19296312:A>ACAT",
+      "refReads": 0,
+      "altReads": 20,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr11:104346923:AT>A",
+      "refReads": 18,
+      "altReads": 7,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr13:100413837:T>TTA",
+      "refReads": 0,
+      "altReads": 5,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr17:66357470:T>TTTA",
+      "refReads": 32,
+      "altReads": 17,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr1:194735339:A>AT",
+      "refReads": 18,
+      "altReads": 12,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr1:227880191:GAA>G",
+      "refReads": 25,
+      "altReads": 14,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr3:67821389:ATC>A",
+      "refReads": 1,
+      "altReads": 0,
+      "ambiguousReads": 0,
+      "status": "REF_EVIDENCE_ONLY"
+    },
+    {
+      "variantId": "chr4:69200378:TG>T",
+      "refReads": 34,
+      "altReads": 50,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr5:10528183:GCT>G",
+      "refReads": 40,
+      "altReads": 12,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr7:87111152:ATTC>A",
+      "refReads": 35,
+      "altReads": 22,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr8:15026886:CT>C",
+      "refReads": 13,
+      "altReads": 5,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    },
+    {
+      "variantId": "chr8:57908496:AT>A",
+      "refReads": 24,
+      "altReads": 12,
+      "ambiguousReads": 0,
+      "status": "ALT_EVIDENCE"
+    }
+  ],
+  "clientWallSeconds": 4.33718853100072
+}

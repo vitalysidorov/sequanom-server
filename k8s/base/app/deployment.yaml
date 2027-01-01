@@ -1,0 +1,117 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sequanom-app
+  namespace: sequanom
+  labels:
+    app: sequanom
+spec:
+  selector:
+    matchLabels:
+      app: sequanom
+  template:
+    metadata:
+      labels:
+        app: sequanom
+    spec:
+      serviceAccountName: sequanom-sa
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      volumes:
+        - name: tmp
+          emptyDir:
+            sizeLimit: 256Mi
+        - name: redis-tls
+          secret:
+            secretName: redis-client-tls
+            defaultMode: 0440
+            items:
+              - key: ca.crt
+                path: ca.crt
+              - key: tls.crt
+                path: tls.crt
+              - key: tls.key
+                path: tls.key
+      terminationGracePeriodSeconds: 1000
+      containers:
+        - name: app
+          image: sequanom:secure-dev
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8080
+            - name: management
+              containerPort: 8081
+
+          envFrom:
+            - configMapRef:
+                name: sequanom-config
+
+          env:
+            - name: SPRING_DATA_REDIS_GENE_TLS_KEY
+              value: /etc/redis-tls/tls.key
+            - name: SPRING_DATA_REDIS_GENE_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: redis-app-auth
+                  key: password
+            - name: SEQUANOM_AUTH_ISSUER_URI
+              valueFrom:
+                configMapKeyRef:
+                  name: sequanom-auth
+                  key: issuer-uri
+            - name: SEQUANOM_AUTH_JWK_SET_URI
+              valueFrom:
+                configMapKeyRef:
+                  name: sequanom-auth
+                  key: jwk-set-uri
+                  optional: true
+
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+            - name: redis-tls
+              mountPath: /etc/redis-tls
+              readOnly: true
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+
+          lifecycle:
+            preStop:
+              sleep:
+                seconds: 5
+
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "1Gi"
+            limits:
+              cpu: "2"
+              memory: "2Gi"
+
+          startupProbe:
+            httpGet:
+              path: /actuator/health
+              port: management
+            periodSeconds: 10
+            failureThreshold: 30
+          readinessProbe:
+            httpGet:
+              path: /actuator/health/readiness
+              port: management
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: management
+            periodSeconds: 15
+

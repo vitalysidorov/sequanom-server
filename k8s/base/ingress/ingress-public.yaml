@@ -1,0 +1,33 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: app-ingress-public
+  namespace: sequanom
+  annotations:
+    traefik.ingress.kubernetes.io/router.entrypoints: websecure
+    traefik.ingress.kubernetes.io/router.tls: "true"
+spec:
+  ingressClassName: traefik
+  tls:
+    - hosts:
+        - sequanom.example.com
+      secretName: app-tls-secret
+  rules:
+    - host: sequanom.example.com
+      http:
+        paths:
+          - path: /api/v1/variants
+            pathType: Prefix
+            backend:
+              service:
+                name: sequanom-service
+                port:
+                  number: 8080
+
+          - path: /ui
+            pathType: Prefix
+            backend:
+              service:
+                name: sequanom-service
+                port:
+                  number: 8080

@@ -1,0 +1,60 @@
+{
+  "databaseSlot": "blue",
+  "databaseGeneration": 12,
+  "targets": 100000,
+  "buildMs": 4096,
+  "k": 31,
+  "seedBatchSize": 256,
+  "bucketPresenceExpectedKeys": 200000,
+  "bucketPresenceKeysScanned": 197214,
+  "bucketPresenceBits": 4194304,
+  "bucketPresenceHashes": 3,
+  "bucketPresenceEstimatedFpr": 0.002368073987396038,
+  "clientWallSeconds": 4.106817554998997,
+  "resources": {
+    "redis": {
+      "used_memory": "45581464",
+      "used_memory_rss": "57896960",
+      "used_memory_peak": "47901496",
+      "maxmemory": "536870912",
+      "maxmemory_policy": "noeviction"
+    },
+    "dbsize": 217068,
+    "dockerStats": [
+      {
+        "BlockIO": "160MB / 184kB",
+        "CPUPerc": "0.49%",
+        "Container": "9fbcf4ddb400efeb895ceb4ff48eac805a9d071f362aac07b6afd953a8578464",
+        "ID": "9fbcf4ddb400",
+        "MemPerc": "8.95%",
+        "MemUsage": "481.1MiB / 5.249GiB",
+        "Name": "sequanom-protected-bench-1227-app-1",
+        "NetIO": "5.33GB / 860MB",
+        "PIDs": "49"
+      },
+      {
+        "BlockIO": "326MB / 183MB",
+        "CPUPerc": "0.51%",
+        "Container": "ff9e68d39bf3580143eb7b43cab8a8ddca85d09742d47c88dcbf3e47ee9ef32c",
+        "ID": "ff9e68d39bf3",
+        "MemPerc": "13.14%",
+        "MemUsage": "706.4MiB / 5.249GiB",
+        "Name": "sequanom-protected-bench-1227-keycloak-1",
+        "NetIO": "20.8kB / 18.5kB",
+        "PIDs": "42"
+      },
+      {
+        "BlockIO": "31.9MB / 131MB",
+        "CPUPerc": "0.64%",
+        "Container": "9ece200223fb0f9d7ebfd3fa14fdd3850fc64e5378dc72301c78175e94b059fb",
+        "ID": "9ece200223fb",
+        "MemPerc": "1.04%",
+        "MemUsage": "56.02MiB / 5.249GiB",
+        "Name": "sequanom-protected-bench-1227-redis-gene-1",
+        "NetIO": "841MB / 217MB",
+        "PIDs": "7"
+      }
+    ],
+    "note": "Post-operation snapshots, not peak per-request."
+  }
+}

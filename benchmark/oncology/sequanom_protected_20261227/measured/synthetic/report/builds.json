@@ -1,0 +1,185 @@
+[
+  {
+    "databaseSlot": "green",
+    "databaseGeneration": 1,
+    "targets": 26,
+    "buildMs": 254,
+    "k": 31,
+    "seedBatchSize": 256,
+    "bucketPresenceExpectedKeys": 52,
+    "bucketPresenceKeysScanned": 52,
+    "bucketPresenceBits": 1048576,
+    "bucketPresenceHashes": 3,
+    "bucketPresenceEstimatedFpr": 3.2921312357013127e-12,
+    "catalog": 26,
+    "clientWallSeconds": 0.3033730570004991,
+    "resourcesAfterBuild": {
+      "redis": {
+        "used_memory": "1696008",
+        "used_memory_rss": "9760768",
+        "used_memory_peak": "2282472",
+        "maxmemory": "536870912",
+        "maxmemory_policy": "noeviction"
+      },
+      "dbsize": 59,
+      "dockerStats": [
+        {
+          "BlockIO": "160MB / 32.8kB",
+          "CPUPerc": "0.69%",
+          "Container": "9fbcf4ddb400efeb895ceb4ff48eac805a9d071f362aac07b6afd953a8578464",
+          "ID": "9fbcf4ddb400",
+          "MemPerc": "6.70%",
+          "MemUsage": "359.9MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-app-1",
+          "NetIO": "30.4kB / 213kB",
+          "PIDs": "47"
+        },
+        {
+          "BlockIO": "326MB / 182MB",
+          "CPUPerc": "2.28%",
+          "Container": "ff9e68d39bf3580143eb7b43cab8a8ddca85d09742d47c88dcbf3e47ee9ef32c",
+          "ID": "ff9e68d39bf3",
+          "MemPerc": "13.12%",
+          "MemUsage": "705.1MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-keycloak-1",
+          "NetIO": "17.8kB / 10.4kB",
+          "PIDs": "46"
+        },
+        {
+          "BlockIO": "31.3MB / 197kB",
+          "CPUPerc": "5.43%",
+          "Container": "9ece200223fb0f9d7ebfd3fa14fdd3850fc64e5378dc72301c78175e94b059fb",
+          "ID": "9ece200223fb",
+          "MemPerc": "0.16%",
+          "MemUsage": "8.719MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-redis-gene-1",
+          "NetIO": "210kB / 13.6kB",
+          "PIDs": "6"
+        }
+      ],
+      "note": "Post-operation snapshots, not peak per-request."
+    }
+  },
+  {
+    "databaseSlot": "blue",
+    "databaseGeneration": 2,
+    "targets": 1000,
+    "buildMs": 278,
+    "k": 31,
+    "seedBatchSize": 256,
+    "bucketPresenceExpectedKeys": 2000,
+    "bucketPresenceKeysScanned": 2000,
+    "bucketPresenceBits": 1048576,
+    "bucketPresenceHashes": 3,
+    "bucketPresenceEstimatedFpr": 1.857497377694402e-07,
+    "catalog": 1000,
+    "clientWallSeconds": 0.3024212170003011,
+    "resourcesAfterBuild": {
+      "redis": {
+        "used_memory": "2481640",
+        "used_memory_rss": "11554816",
+        "used_memory_peak": "3047952",
+        "maxmemory": "536870912",
+        "maxmemory_policy": "noeviction"
+      },
+      "dbsize": 2064,
+      "dockerStats": [
+        {
+          "BlockIO": "160MB / 32.8kB",
+          "CPUPerc": "0.66%",
+          "Container": "9fbcf4ddb400efeb895ceb4ff48eac805a9d071f362aac07b6afd953a8578464",
+          "ID": "9fbcf4ddb400",
+          "MemPerc": "7.11%",
+          "MemUsage": "382.2MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-app-1",
+          "NetIO": "100MB / 1.12MB",
+          "PIDs": "51"
+        },
+        {
+          "BlockIO": "326MB / 182MB",
+          "CPUPerc": "0.59%",
+          "Container": "ff9e68d39bf3580143eb7b43cab8a8ddca85d09742d47c88dcbf3e47ee9ef32c",
+          "ID": "ff9e68d39bf3",
+          "MemPerc": "13.12%",
+          "MemUsage": "705.2MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-keycloak-1",
+          "NetIO": "18.6kB / 11.9kB",
+          "PIDs": "46"
+        },
+        {
+          "BlockIO": "31.3MB / 864kB",
+          "CPUPerc": "0.23%",
+          "Container": "9ece200223fb0f9d7ebfd3fa14fdd3850fc64e5378dc72301c78175e94b059fb",
+          "ID": "9ece200223fb",
+          "MemPerc": "0.19%",
+          "MemUsage": "10.25MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-redis-gene-1",
+          "NetIO": "783kB / 748kB",
+          "PIDs": "6"
+        }
+      ],
+      "note": "Post-operation snapshots, not peak per-request."
+    }
+  },
+  {
+    "databaseSlot": "green",
+    "databaseGeneration": 3,
+    "targets": 10000,
+    "buildMs": 1132,
+    "k": 31,
+    "seedBatchSize": 256,
+    "bucketPresenceExpectedKeys": 20000,
+    "bucketPresenceKeysScanned": 20000,
+    "bucketPresenceBits": 1048576,
+    "bucketPresenceHashes": 3,
+    "bucketPresenceEstimatedFpr": 0.0001720108955371078,
+    "catalog": 10000,
+    "clientWallSeconds": 1.1542130329999054,
+    "resourcesAfterBuild": {
+      "redis": {
+        "used_memory": "7018104",
+        "used_memory_rss": "16240640",
+        "used_memory_peak": "7565008",
+        "maxmemory": "536870912",
+        "maxmemory_policy": "noeviction"
+      },
+      "dbsize": 22012,
+      "dockerStats": [
+        {
+          "BlockIO": "160MB / 49.2kB",
+          "CPUPerc": "0.63%",
+          "Container": "9fbcf4ddb400efeb895ceb4ff48eac805a9d071f362aac07b6afd953a8578464",
+          "ID": "9fbcf4ddb400",
+          "MemPerc": "7.88%",
+          "MemUsage": "423.5MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-app-1",
+          "NetIO": "205MB / 7.42MB",
+          "PIDs": "50"
+        },
+        {
+          "BlockIO": "326MB / 182MB",
+          "CPUPerc": "0.42%",
+          "Container": "ff9e68d39bf3580143eb7b43cab8a8ddca85d09742d47c88dcbf3e47ee9ef32c",
+          "ID": "ff9e68d39bf3",
+          "MemPerc": "13.12%",
+          "MemUsage": "705.2MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-keycloak-1",
+          "NetIO": "18.6kB / 11.9kB",
+          "PIDs": "46"
+        },
+        {
+          "BlockIO": "31.4MB / 4.4MB",
+          "CPUPerc": "0.23%",
+          "Container": "9ece200223fb0f9d7ebfd3fa14fdd3850fc64e5378dc72301c78175e94b059fb",
+          "ID": "9ece200223fb",
+          "MemPerc": "0.27%",
+          "MemUsage": "14.59MiB / 5.249GiB",
+          "Name": "sequanom-protected-bench-1227-redis-gene-1",
+          "NetIO": "6.42MB / 4.04MB",
+          "PIDs": "6"
+        }
+      ],
+      "note": "Post-operation snapshots, not peak per-request."
+    }
+  }
+]

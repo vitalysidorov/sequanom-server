@@ -1,0 +1,389 @@
+[
+  {
+    "tool": "MutScan",
+    "catalog": 26,
+    "repeat": 1,
+    "requestedThreads": 4,
+    "command": [
+      "mutscan",
+      "-m",
+      "mutscan_26.csv",
+      "-1",
+      "mixed.fastq",
+      "--json=result.json",
+      "--html=",
+      "--simplified=off",
+      "-t",
+      "4",
+      "-S",
+      "3"
+    ],
+    "virtualMemoryLimitKiB": 3500000,
+    "timeoutSeconds": 120,
+    "ok": true,
+    "wallSeconds": 4.507707700999163,
+    "exitCode": 0,
+    "maxRSSKiB": 621812,
+    "userCPUSeconds": 4.97,
+    "systemCPUSeconds": 1.34,
+    "version": "1.14.1",
+    "rawJsonSha256": "33271d3d8649fc1c5e69aabff85067f38b0b60858e68df129c1bffcc73643dd4",
+    "rawJsonBytes": 21926,
+    "rawJsonEscapingRepaired": false,
+    "records": 100000,
+    "recordsPerSecond": 22184.224584445517,
+    "nativeAt3": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "byType": {
+        "SNV": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "INS": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        }
+      },
+      "fixedPanel": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "tn": 13,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "strictFullContextQ25At3": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "byType": {
+        "SNV": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "INS": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        }
+      },
+      "fixedPanel": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "tn": 13,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "returnedStrictAltTotal": 52
+  },
+  {
+    "tool": "MutScan",
+    "catalog": 1000,
+    "repeat": 1,
+    "requestedThreads": 4,
+    "command": [
+      "mutscan",
+      "-m",
+      "mutscan_1000.csv",
+      "-1",
+      "mixed.fastq",
+      "--json=result.json",
+      "--html=",
+      "--simplified=off",
+      "-t",
+      "4",
+      "-S",
+      "3"
+    ],
+    "virtualMemoryLimitKiB": 3500000,
+    "timeoutSeconds": 120,
+    "ok": true,
+    "wallSeconds": 34.03032621700004,
+    "exitCode": 0,
+    "maxRSSKiB": 2612584,
+    "userCPUSeconds": 41.77,
+    "systemCPUSeconds": 4.14,
+    "version": "1.14.1",
+    "rawJsonSha256": "6002e47dd33b581765e590d49d487361d2411774d1fb2047e192ce0aab219690",
+    "rawJsonBytes": 21930,
+    "rawJsonEscapingRepaired": false,
+    "records": 100000,
+    "recordsPerSecond": 2938.5554332430834,
+    "nativeAt3": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 987,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "byType": {
+        "SNV": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 328,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "INS": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 330,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 329,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        }
+      },
+      "fixedPanel": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "tn": 13,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "strictFullContextQ25At3": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 987,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "byType": {
+        "SNV": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 328,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "INS": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 330,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 329,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        }
+      },
+      "fixedPanel": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "tn": 13,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "returnedStrictAltTotal": 52
+  },
+  {
+    "tool": "MutScan",
+    "catalog": 10000,
+    "repeat": 1,
+    "requestedThreads": 4,
+    "command": [
+      "mutscan",
+      "-m",
+      "mutscan_10000.csv",
+      "-1",
+      "mixed.fastq",
+      "--json=result.json",
+      "--html=",
+      "--simplified=off",
+      "-t",
+      "4",
+      "-S",
+      "3"
+    ],
+    "virtualMemoryLimitKiB": 3500000,
+    "timeoutSeconds": 120,
+    "ok": true,
+    "wallSeconds": 10.915004925000176,
+    "exitCode": 0,
+    "maxRSSKiB": 944936,
+    "userCPUSeconds": 14.3,
+    "systemCPUSeconds": 1.92,
+    "version": "1.14.1",
+    "rawJsonSha256": "52ef49501c9ba0c6c1bdbe149db267094f60eb9062249d12b59e63dbd4c055f6",
+    "rawJsonBytes": 21932,
+    "rawJsonEscapingRepaired": false,
+    "records": 100000,
+    "recordsPerSecond": 9161.699943071568,
+    "nativeAt3": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 9987,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "byType": {
+        "SNV": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3328,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "INS": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3330,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3329,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        }
+      },
+      "fixedPanel": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "tn": 13,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "strictFullContextQ25At3": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 9987,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "byType": {
+        "SNV": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3328,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "INS": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3330,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3329,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        }
+      },
+      "fixedPanel": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "tn": 13,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "returnedStrictAltTotal": 52
+  }
+]

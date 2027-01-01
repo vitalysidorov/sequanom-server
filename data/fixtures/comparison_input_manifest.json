@@ -1,0 +1,32 @@
+{
+  "tumor": {
+    "records": 500000,
+    "bytes": 185428144,
+    "sha256": "9ee70b4a6cb3a48af1426314827ab7327c53afa209b76ca12de12e834d359c28"
+  },
+  "normal": {
+    "records": 500000,
+    "bytes": 185458236,
+    "sha256": "abd0ffeeb2f2a8b6e10a0c58e016b370a6c0fb60ecf0435227ba60515c6a07ec"
+  },
+  "26": {
+    "targets": 26,
+    "sha256": "38f945356efe3af04544a3fb3edaa3adffb164b09ffcca6e6ba4279fcb4f314b",
+    "bytes": 2360
+  },
+  "1000": {
+    "targets": 1000,
+    "sha256": "b00bf6850d71c2473b378c7e63e798f2af5908c095e35aecb9b00c28dd4ab1a4",
+    "bytes": 88910
+  },
+  "10000": {
+    "targets": 10000,
+    "sha256": "1884e55e7d86ac02c226dfeab028df968963e8117bb8b6019de802427cf57d2f",
+    "bytes": 888677
+  },
+  "100000": {
+    "targets": 100000,
+    "sha256": "1bd0f562937bb4af1eb672d72deb69155de60be0bf65bf9d9260244bf5b6b0b0",
+    "bytes": 8886139
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "sources/chr17.fa.gz": {
+    "bytes": 25930986,
+    "sha256": "9acaede8d9b0a190489b49ebf38063bc69897c0d5f125c7549a6f7ee91a0b3c0"
+  },
+  "sources/chr19.fa.gz": {
+    "bytes": 17916986,
+    "sha256": "e56423c5fb8d06fd34f6c9ddd7b7cb40aa97cd73c8f3e5b6a3a41ea4556cd4e8"
+  },
+  "sources/chr22.fa.gz": {
+    "bytes": 12255678,
+    "sha256": "05f9d97d6fbfd08a44ca45b50837ca2ae9c471f35ba79dffec04d2cb5eaaf695"
+  },
+  "sources/clinvar_20261208.vcf.gz": {
+    "bytes": 201871243,
+    "sha256": "cfdad8dd8215e51d385a34184fd20699dc840924182c14224bdf66d572e295e6"
+  },
+  "sources/AmpliSeqValidation.tar.gz": {
+    "bytes": 3938434,
+    "sha256": "703e3dc56aef4e12c880ff67cd79fb444e097af997b750e17f36df4dccc857a9"
+  },
+  "prepared/replicate2/catalog_100000.tsv": {
+    "bytes": 14586140,
+    "sha256": "80d1467d5500ff376341114335028994765ec43bfe506dec5a9c6f6d90dd547e"
+  },
+  "prepared/replicate2/truth.tsv": {
+    "bytes": 1282,
+    "sha256": "1a1504940fa2966bb3b89af4f6a2d329a4fe352df0e6b30bc513e94d67c940d9"
+  },
+  "prepared/replicate2/tumor.fastq": {
+    "bytes": 185428144,
+    "sha256": "9ee70b4a6cb3a48af1426314827ab7327c53afa209b76ca12de12e834d359c28"
+  },
+  "prepared/replicate2/normal.fastq": {
+    "bytes": 185458236,
+    "sha256": "abd0ffeeb2f2a8b6e10a0c58e016b370a6c0fb60ecf0435227ba60515c6a07ec"
+  },
+  "prepared/replicate2/tumor_R1.fastq.gz": {
+    "bytes": 20965099,
+    "sha256": "accd302e1320f71e5ffe2224d36d4d8a7595b4b4e47da79ac0bbeafe2698728b"
+  },
+  "prepared/replicate2/tumor_R2.fastq.gz": {
+    "bytes": 21978308,
+    "sha256": "3f6f5ff993f50f217216ae5b3818e79878c7167f4cf472ce9e99f33724723617"
+  },
+  "prepared/replicate2/normal_R1.fastq.gz": {
+    "bytes": 20967051,
+    "sha256": "be741292d62fd3d97df2ccb471f67eb84f99d3a1079d0e44023566036600ddb6"
+  },
+  "prepared/replicate2/normal_R2.fastq.gz": {
+    "bytes": 22737550,
+    "sha256": "f4989132b80fbbda397360fa4683ef4d409ea5f291735363a32787a3aa2188ec"
+  },
+  "truth_indel.vcf.gz": {
+    "sha256": "db7dc8be2ec04bab830ff1411146c7d538c217ff684e874b85d98a3dbbda91cf",
+    "bytes": 269761,
+    "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/seqc/Somatic_Mutation_WG/release/v1.2.1/high-confidence_sINDEL_in_HC_regions_v1.2.1.vcf.gz"
+  }
+}

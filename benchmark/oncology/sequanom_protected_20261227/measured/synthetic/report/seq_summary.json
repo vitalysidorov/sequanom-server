@@ -1,0 +1,200 @@
+[
+  {
+    "tool": "SequAnom",
+    "catalog": 26,
+    "repeats": 2,
+    "attempts": 2,
+    "records": 100000,
+    "medianWallSeconds": 1.1262399355000525,
+    "wallSecondsAll": [
+      1.359164306000821,
+      0.8933155649992841
+    ],
+    "recordsPerSecond": 88791.02653698728,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "tn": 13,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "byType": {
+      "SNV": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "INS": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "DEL": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "fixedPanel": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "oracleTargets": 26,
+    "oracleCountMatches": 26,
+    "oracleRef": 78,
+    "oracleAlt": 52,
+    "oracleAmbiguous": 0,
+    "observedRef": 78,
+    "observedAlt": 52,
+    "observedAmbiguous": 0
+  },
+  {
+    "tool": "SequAnom",
+    "catalog": 1000,
+    "repeats": 2,
+    "attempts": 2,
+    "records": 100000,
+    "medianWallSeconds": 1.4792275125009837,
+    "wallSecondsAll": [
+      1.5717537850014196,
+      1.3867012400005478
+    ],
+    "recordsPerSecond": 67602.85294513375,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "tn": 987,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "byType": {
+      "SNV": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 328,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "INS": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 330,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "DEL": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 329,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "fixedPanel": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "oracleTargets": 1000,
+    "oracleCountMatches": 1000,
+    "oracleRef": 3000,
+    "oracleAlt": 52,
+    "oracleAmbiguous": 0,
+    "observedRef": 3000,
+    "observedAlt": 52,
+    "observedAmbiguous": 0
+  },
+  {
+    "tool": "SequAnom",
+    "catalog": 10000,
+    "repeats": 2,
+    "attempts": 2,
+    "records": 100000,
+    "medianWallSeconds": 2.7741666140000234,
+    "wallSecondsAll": [
+      2.8634255699998903,
+      2.6849076580001565
+    ],
+    "recordsPerSecond": 36046.86160353279,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "tn": 9987,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "byType": {
+      "SNV": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3328,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "INS": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3330,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "DEL": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3329,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "fixedPanel": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "oracleTargets": 10000,
+    "oracleCountMatches": 10000,
+    "oracleRef": 30000,
+    "oracleAlt": 52,
+    "oracleAmbiguous": 0,
+    "observedRef": 30000,
+    "observedAlt": 52,
+    "observedAmbiguous": 0
+  }
+]

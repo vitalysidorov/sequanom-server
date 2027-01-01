@@ -1,0 +1,48 @@
+{
+  "selection": {
+    "SEQC2_total_three_chromosomes": 99,
+    "SEQC2_indexable_DEL": 84,
+    "SEQC2_indexable_INS": 10,
+    "SEQC2_not_indexable": 5,
+    "ClinVar_candidate": 44616,
+    "ClinVar_not_indexable": 5042,
+    "ClinVar_indexable_INS": 11960,
+    "ClinVar_indexable_DEL": 27614
+  },
+  "orthogonal": [
+    {
+      "variant_id": "chr17:66357470:T>TTTA",
+      "validation": "YES",
+      "tumorAlt": "1397",
+      "tumorDepth": "2874",
+      "normalAlt": "0",
+      "normalDepth": "3319"
+    }
+  ],
+  "counts": {
+    "1000": {
+      "SNV": 500,
+      "INS": 250,
+      "DEL": 250
+    },
+    "10000": {
+      "SNV": 5000,
+      "INS": 2500,
+      "DEL": 2500
+    },
+    "100000": {
+      "SNV": 95000,
+      "INS": 2500,
+      "DEL": 2500
+    }
+  },
+  "hashes": {
+    "catalog_1000.tsv": "abe8a8c83700fcf34a5b1c8a0e224cc4953c944be317f3de14d145793f68e7b3",
+    "catalog_10000.tsv": "3a36220041aabfb5e8c77b0847c070cb2beabf32447a8bcfb0933ddcd41d9c18",
+    "catalog_100000.tsv": "51f086f2760bf6308112e19ed10e87fc03d2bfa117a7094031758ab28664a73d",
+    "labels.tsv": "2d8389f521892cb6f3d5f5a0d33a1df7d132519a8d64232a19175145ee849e29",
+    "provenance_1000.tsv": "1fe1fd65932c3eca849d71b0021ffa861112a57601a447b6348e014ff35eeb0c",
+    "provenance_10000.tsv": "e6547fd57c5c135461ce90d407b735f2b85521c563c2d07eec64e8c83a209ab3",
+    "provenance_100000.tsv": "da5a1ffa9c4688bf863f7b7043d1e8892fcd98ee840bdbed7e0d709416e506b9"
+  }
+}

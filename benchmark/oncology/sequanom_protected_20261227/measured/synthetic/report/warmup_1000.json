@@ -1,0 +1,72 @@
+{
+  "tool": "SequAnom",
+  "catalog": 1000,
+  "repeat": 0,
+  "ok": true,
+  "wallSeconds": 2.520577269999194,
+  "serverScanMs": 2472,
+  "readsProcessed": 100000,
+  "recordsPerSecond": 39673.45147091324,
+  "evidenceHash": "abb47e367f45fc8772e9620f7c5d129c175a24af549f6d39d37e82a2b704980a",
+  "rawJsonSha256": "8b902a62fa5f805bc32c4be01f5f4df02285a7b17c6b09d801bda6aded8e6ab1",
+  "rawJsonBytes": 156811,
+  "generation": 2,
+  "scanParallelism": 4,
+  "scanBatchSize": 128,
+  "redisBucketLookups": 3048,
+  "candidatePairs": 3052,
+  "tp": 13,
+  "fp": 0,
+  "fn": 0,
+  "tn": 987,
+  "recall": 1.0,
+  "precision": 1.0,
+  "f1": 1.0,
+  "byType": {
+    "SNV": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 328,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "INS": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "tn": 330,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "DEL": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "tn": 329,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    }
+  },
+  "fixedPanel": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "tn": 13,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0
+  },
+  "oracleTargets": 1000,
+  "oracleCountMatches": 1000,
+  "oracleRef": 3000,
+  "oracleAlt": 52,
+  "oracleAmbiguous": 0,
+  "observedRef": 3000,
+  "observedAlt": 52,
+  "observedAmbiguous": 0,
+  "mismatches": []
+}

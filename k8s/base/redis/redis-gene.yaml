@@ -1,0 +1,138 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: redis-gene
+  namespace: sequanom
+  labels:
+    app: redis-gene
+spec:
+  clusterIP: None
+  selector:
+    app: redis-gene
+  ports:
+    - name: redis
+      port: 6379
+      targetPort: 6379
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: redis-gene
+  namespace: sequanom
+spec:
+  serviceName: redis-gene
+  replicas: 1
+  selector:
+    matchLabels:
+      app: redis-gene
+  template:
+    metadata:
+      labels:
+        app: redis-gene
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 999
+        runAsGroup: 1000
+        fsGroup: 1000
+        seccompProfile:
+          type: RuntimeDefault
+      volumes:
+        - name: acl
+          secret:
+            secretName: redis-acl
+            defaultMode: 0440
+            items:
+              - key: users.acl
+                path: users.acl
+        - name: tls
+          secret:
+            secretName: redis-server-tls
+            defaultMode: 0440
+            items:
+              - key: tls.crt
+                path: tls.crt
+              - key: tls.key
+                path: tls.key
+              - key: ca.crt
+                path: ca.crt
+      containers:
+        - name: redis
+          image: sequanom-redis:secure-dev
+          ports:
+            - containerPort: 6379
+              name: redis
+          args:
+            - redis-server
+            - --port
+            - "0"
+            - --tls-port
+            - "6379"
+            - --tls-cert-file
+            - /etc/redis-tls/tls.crt
+            - --tls-key-file
+            - /etc/redis-tls/tls.key
+            - --tls-ca-cert-file
+            - /etc/redis-tls/ca.crt
+            - --tls-auth-clients
+            - "yes"
+            - --tls-protocols
+            - "TLSv1.2 TLSv1.3"
+            - --aclfile
+            - /etc/redis-acl/users.acl
+            - --protected-mode
+            - "yes"
+            - --appendonly
+            - "yes"
+            - --maxmemory
+            - 2gb
+            - --maxmemory-policy
+            - noeviction
+            - --io-threads
+            - "1"
+            - --io-threads-do-reads
+            - "no"
+          startupProbe:
+            tcpSocket:
+              port: redis
+            periodSeconds: 5
+            failureThreshold: 30
+          readinessProbe:
+            tcpSocket:
+              port: redis
+            periodSeconds: 5
+          livenessProbe:
+            tcpSocket:
+              port: redis
+            periodSeconds: 15
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "512Mi"
+            limits:
+              cpu: "1"
+              memory: "3Gi"
+          volumeMounts:
+            - name: acl
+              mountPath: /etc/redis-acl
+              readOnly: true
+            - name: tls
+              mountPath: /etc/redis-tls
+              readOnly: true
+            - name: data
+              mountPath: /data
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes: ["ReadWriteOnce"]
+        resources:
+          requests:
+            storage: 10Gi
+

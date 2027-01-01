@@ -1,0 +1,14 @@
+{
+  "databaseSlot": "green",
+  "databaseGeneration": 15,
+  "targets": 13,
+  "buildMs": 74,
+  "k": 31,
+  "seedBatchSize": 256,
+  "bucketPresenceExpectedKeys": 26,
+  "bucketPresenceKeysScanned": 26,
+  "bucketPresenceBits": 1048576,
+  "bucketPresenceHashes": 3,
+  "bucketPresenceEstimatedFpr": 4.115623231276759e-13,
+  "clientWallSeconds": 0.08422254800098017
+}

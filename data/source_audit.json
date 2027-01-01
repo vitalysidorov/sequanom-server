@@ -1,0 +1,135 @@
+{
+  "checked_utc": "2026-12-26T19:00:02.603006+03:00",
+  "scope": "URL availability only; source SHA pinned and local files verified independently. Official archive, MD5, two ENA ten-record prefixes and synthetic clean smoke were checked byte-for-byte.",
+  "results": [
+    {
+      "file": "prepared/replicate1/normal_R1.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/006/SRR8955956/SRR8955956_1.fastq.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "280350539",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "prepared/replicate1/normal_R2.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/006/SRR8955956/SRR8955956_2.fastq.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "292879176",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "prepared/replicate1/tumor_R1.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/005/SRR8955955/SRR8955955_1.fastq.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "310045383",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "prepared/replicate1/tumor_R2.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/005/SRR8955955/SRR8955955_2.fastq.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "327238064",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "prepared/replicate2/normal_R1.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/008/SRR8955958/SRR8955958_1.fastq.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "253228768",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "prepared/replicate2/normal_R2.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/008/SRR8955958/SRR8955958_2.fastq.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "277654159",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "prepared/replicate2/tumor_R1.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/007/SRR8955957/SRR8955957_1.fastq.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "297075671",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "prepared/replicate2/tumor_R2.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR895/007/SRR8955957/SRR8955957_2.fastq.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "312958111",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "sources/AmpliSeqValidation.tar.gz",
+      "url": "https://drive.usercontent.google.com/download?id=11sDkBGnlP1L_qtkDqfAf6OrZ1Tx09RvJ&export=download&confirm=t",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "3938434",
+      "content_type": "application/octet-stream"
+    },
+    {
+      "file": "sources/chr17.fa.gz",
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr17.fa.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "25930986",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "sources/chr19.fa.gz",
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr19.fa.gz",
+      "method": "GET range 0-0, only one byte read",
+      "status": 206,
+      "content_length": "1",
+      "content_type": "application/x-gzip",
+      "head_error": "<urlopen error timed out>"
+    },
+    {
+      "file": "sources/chr22.fa.gz",
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr22.fa.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "12255678",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "sources/clinvar_20261208.vcf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/2026/clinvar_20261208.vcf.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "201871243",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "sources/clinvar_20261208.vcf.gz.md5",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/archive_2.0/2026/clinvar_20261208.vcf.gz.md5",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "132",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "sources/truth.vcf.gz",
+      "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/seqc/Somatic_Mutation_WG/release/v1.2.1/high-confidence_sSNV_in_HC_regions_v1.2.1.vcf.gz",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "4818105",
+      "content_type": "application/x-gzip"
+    },
+    {
+      "file": "sources/tools/k3d-linux-amd64",
+      "url": "https://github.com/k3d-io/k3d/releases/download/v5.9.0/k3d-linux-amd64",
+      "status": 200,
+      "head_error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "range_error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "windows_retry": "Windows curl HEAD follow redirects, HTTP 200, Content-Length 24887458; WSL attempt DNS failure, local verified binary retained."
+    }
+  ]
+}

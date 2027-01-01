@@ -1,0 +1,317 @@
+[
+  {
+    "tool": "MutScan",
+    "catalog": 26,
+    "repeats": 1,
+    "attempts": 1,
+    "records": 100000,
+    "medianWallSeconds": 4.507707700999163,
+    "wallSecondsAll": [
+      4.507707700999163
+    ],
+    "recordsPerSecond": 22184.224584445517,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "tn": 13,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "byType": {
+      "SNV": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "INS": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "DEL": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "fixedPanel": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "strictFullContextQ25At3": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "byType": {
+        "SNV": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "INS": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        }
+      },
+      "fixedPanel": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "tn": 13,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "maxRSSKiB": 621812
+  },
+  {
+    "tool": "MutScan",
+    "catalog": 1000,
+    "repeats": 1,
+    "attempts": 1,
+    "records": 100000,
+    "medianWallSeconds": 34.03032621700004,
+    "wallSecondsAll": [
+      34.03032621700004
+    ],
+    "recordsPerSecond": 2938.5554332430834,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "tn": 987,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "byType": {
+      "SNV": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 328,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "INS": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 330,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "DEL": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 329,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "fixedPanel": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "strictFullContextQ25At3": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 987,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "byType": {
+        "SNV": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 328,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "INS": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 330,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 329,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        }
+      },
+      "fixedPanel": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "tn": 13,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "maxRSSKiB": 2612584
+  },
+  {
+    "tool": "MutScan",
+    "catalog": 10000,
+    "repeats": 1,
+    "attempts": 1,
+    "records": 100000,
+    "medianWallSeconds": 10.915004925000176,
+    "wallSecondsAll": [
+      10.915004925000176
+    ],
+    "recordsPerSecond": 9161.699943071568,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "tn": 9987,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "byType": {
+      "SNV": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3328,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "INS": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3330,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "DEL": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3329,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "fixedPanel": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "strictFullContextQ25At3": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "tn": 9987,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "byType": {
+        "SNV": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3328,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "INS": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3330,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        "DEL": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3329,
+          "recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        }
+      },
+      "fixedPanel": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "tn": 13,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      }
+    },
+    "maxRSSKiB": 944936
+  }
+]
