@@ -1,5 +1,6 @@
 # SequAnom Server
 
+[![CI](https://github.com/vitalysidorov/sequanom-server/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vitalysidorov/sequanom-server/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25877795.svg)](https://doi.org/10.5281/zenodo.25877795)
 
 SequAnom Server is a service for research screening of known SNVs, pure short insertions/deletions (1-50 bases), and contiguous equal-length substitution blocks (up to 50 bases) directly from FASTQ. It is designed for laboratories and research teams that repeatedly analyze samples against a shared, versioned variant catalog: researchers submit FASTQ through the web interface, lightweight client scripts or API, while processing runs on a central server. The service supports concurrent requests and returns REF, ALT and ambiguous read evidence in JSON. For individual local analysis without server infrastructure, the complementary edition is [SequAnom CLI](https://github.com/vitalysidorov/sequanom-cli). Research use only, not clinical diagnosis or discovery of new variants.
