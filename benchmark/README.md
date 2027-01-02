@@ -4,6 +4,8 @@
 
 Version's 27 December 2026 speed and accuracy campaign is retained. The independent reference-check scripts, original inputs and raw measurement records are preserved. Run on a dedicated Linux/WSL host with Python 3, Docker Compose v2 and available dependencies. See [data preparation](../data/README.md). Use fresh output directories and an unused project name. If the pinned inputs already exist, verify them rather than overwrite them.
 
+The retained 100,000-target SNV and mixed catalogs each contain five unlabeled SNVs whose signatures also occur in the opposite context. The stricter SNV validator rejects these catalogs. To reproduce the archived inputs and measurements unchanged, use the v1.0.0 source tag in an isolated environment. For new experiments, exclude indistinguishable targets, record the resulting catalog size and checksum, and report new measurements. The original measurements and checksums remain unchanged.
+
 ```bash
 B=benchmark/oncology/sequanom_protected_20261227
 S=dist/benchmark-inputs

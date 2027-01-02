@@ -104,10 +104,8 @@ public class VariantScreenService {
             if (ref.length() - offset - refEdit < FLANK || alt.length() - offset - altEdit < FLANK) {
                 throw new IllegalArgumentException("variant must have at least 15 shared bases on each flank: " + id);
             }
-            if (refEdit != 1 || altEdit != 1) {
-                makeSignature(ref, alt, offset, refEdit, id);
-                makeSignature(alt, ref, offset, altEdit, id);
-            }
+            makeSignature(ref, alt, offset, refEdit, id);
+            makeSignature(alt, ref, offset, altEdit, id);
         }
 
         private static int[] editLengths(String ref, String alt, int offset) {
@@ -122,16 +120,12 @@ public class VariantScreenService {
 
         AlleleSignature refSignature() {
             int[] edits = editLengths(ref, alt, offset);
-            return edits[0] == 1 && edits[1] == 1
-                    ? signature(ref.substring(offset - FLANK, offset + FLANK + 1), alt)
-                    : makeSignature(ref, alt, offset, edits[0], id);
+            return makeSignature(ref, alt, offset, edits[0], id);
         }
 
         AlleleSignature altSignature() {
             int[] edits = editLengths(ref, alt, offset);
-            return edits[0] == 1 && edits[1] == 1
-                    ? signature(alt.substring(offset - FLANK, offset + FLANK + 1), ref)
-                    : makeSignature(alt, ref, offset, edits[1], id);
+            return makeSignature(alt, ref, offset, edits[1], id);
         }
 
         private static AlleleSignature makeSignature(String allele, String opposite, int offset,

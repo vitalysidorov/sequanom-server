@@ -1,11 +1,11 @@
 # SequAnom Server
 
 [![CI](https://github.com/vitalysidorov/sequanom-server/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vitalysidorov/sequanom-server/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25877795.svg)](https://doi.org/10.5281/zenodo.25877795)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25877767.svg)](https://doi.org/10.5281/zenodo.25877767)
 
 SequAnom Server - сервис для исследовательского поиска известных SNV, коротких вставок и делеций (1-50 оснований) и блоков замен одинаковой длины (до 50 оснований) непосредственно в FASTQ. Предназначен для лабораторий и исследовательских групп, регулярно анализирующих образцы по общему версионируемому каталогу вариантов: исследователи передают FASTQ через веб-интерфейс, лёгкие клиентские скрипты или API, а вычисления выполняются на центральном сервере. Сервис поддерживает параллельные запросы и возвращает JSON со счётчиками REF, ALT и неоднозначных совпадений. Для индивидуального локального анализа без серверной инфраструктуры существует [SequAnom CLI](https://github.com/vitalysidorov/sequanom-cli). Только для исследовательского скрининга, не для клинической диагностики или поиска новых вариантов.
 
-Релиз [v1.0.0](https://github.com/vitalysidorov/sequanom-server/releases/tag/v1.0.0) | [Изменения](CHANGELOG.ru.md) | [DOI: 10.5281/zenodo.25877795](https://doi.org/10.5281/zenodo.25877795)
+Релиз [v1.0.1](https://github.com/vitalysidorov/sequanom-server/releases/tag/v1.0.1) | [Изменения](CHANGELOG.ru.md) | [DOI (все версии): 10.5281/zenodo.25877767](https://doi.org/10.5281/zenodo.25877767)
 
 [English](README.md) | [Руководство](docs/GUIDE.ru.md) | [MIT](LICENSE) | [Цитирование](CITATION.cff)
 
@@ -24,7 +24,7 @@ Docker Compose: 4 рабочих потока, пакеты анализа 128, 
 
 ## Скорость и точность
 
-Последний защищённый замер от 27.12.2026: 100 тыс. SNV и 500 тыс. прочтений - 8,107/8,395 с (опухоль/норма); смешанный каталог - 6,544/6,489 с. Полные таблицы скорости, TP/FP/FN/TN, Recall, Precision и F1, сравнение с MutScan, результаты независимой эталонной проверки и сырые результаты: [результаты](benchmark/oncology/sequanom_protected_20261227/README.ru.md). [Воспроизведение](benchmark/README.ru.md). Не клиническая валидация.
+Архивный замер защищённой сборки от 27.12.2026 (до v1.0.1): 100 тыс. SNV и 500 тыс. прочтений - 8,107/8,395 с (опухоль/норма); смешанный каталог - 6,544/6,489 с. Полные таблицы скорости, TP/FP/FN/TN, Recall, Precision и F1, сравнение с MutScan, результаты независимой эталонной проверки и сырые результаты: [результаты](benchmark/oncology/sequanom_protected_20261227/README.ru.md). [Воспроизведение](benchmark/README.ru.md). Не клиническая валидация.
 
 ## Использование
 

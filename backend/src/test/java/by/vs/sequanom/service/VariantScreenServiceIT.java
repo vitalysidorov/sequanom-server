@@ -43,6 +43,11 @@ class VariantScreenServiceIT {
             var first = service.build(stream(header + row));
             var evidence = service.scan(stream(fastq), true).evidence();
             assertThrows(InputLimitException.class, () -> service.build(stream(header + row + row)));
+            String left = "ACGTCGATCGGATCA", right = "TGCAGTACGATCGTA";
+            String refMotif = left + "A" + right, altMotif = left + "G" + right;
+            String tail = "TTTTTTTTTT" + altMotif;
+            String repeatRow = "repeat-snv\t" + refMotif + tail + "\t" + altMotif + tail + "\t15\n";
+            assertThrows(IllegalArgumentException.class, () -> service.build(stream(header + repeatRow)));
             assertThrows(InputLimitException.class, () -> service.scan(stream(fastq + fastq), true));
             var after = service.scan(stream(fastq), true);
             assertEquals(first.databaseGeneration(), after.databaseGeneration());

@@ -17,7 +17,6 @@ Operation, configuration, API, deployment and verification in one guide. Separat
 - [Kubernetes](#kubernetes)
 - [Testing and reproduction](#testing)
 - [Verification](#verification)
-- [Release checklist](#release)
 - [Open source](#open-source)
 
 <a id="architecture"></a>
@@ -41,9 +40,7 @@ The immutable per-generation v3 Bloom filter avoids some definitely absent keys.
 
 ### Version management
 
-Redis holds the catalog and coordination metadata under the catalog namespace `human-snv-sequanom-v1`. If upgrading from a build predating the name unification, republish the original TSV into the new namespace; previous keys are not deleted automatically. A new full catalog is built in the inactive blue/green slot; the active pointer is changed after successful construction. A request pins its slot and generation with read leases; the inactive slot cannot be unsafely recycled while readers still use it. Keep independent source manifests: two slots are not a permanent archive. Build errors must be inspected; do not assume a replacement has succeeded just because the HTTP connection opened.
-
-The historical namespace stays unchanged for SNV compatibility. Before publishing mixed variants, update all application replicas together; an older binary cannot read extended allele mappings. Do not mix old and new binaries against an indel catalog.
+Redis holds the catalog and coordination metadata under the catalog namespace `human-snv-sequanom-v1`. A new full catalog is built in the inactive blue/green slot; the active pointer is changed after successful construction. A request pins its slot and generation with read leases; the inactive slot cannot be unsafely recycled while readers still use it. Keep independent source manifests: two slots are not a permanent archive. Build errors must be inspected; do not assume a replacement has succeeded just because the HTTP connection opened.
 
 Redis is one standalone persistent service (AOF and snapshots, noeviction in the local deployment); no separate session Redis or SQL database is required. Application workers hold only request state and evidence counters, not a persisted FASTQ archive. Pod replicas share the same Redis catalog and can serve independent requests. The single Redis is a shared resource and possible failure point; two generations require memory headroom.
 
@@ -69,7 +66,7 @@ The SequAnom evidence rule is fixed: 31-base seeds, full-signature Q25, provisio
 
 Worker count supports 1-8; scan/seed batch sizes support 1-1024. The retained local P4/b128/seed256 profile was a measured compromise on a four-logical-CPU laptop, not a universal optimum. The local Kubernetes profile uses two workers per 2-CPU app pod. A separate larger-catalog benchmark used a higher Redis memory allowance; do not generalize its memory limit to Compose defaults.
 
-Other variables: `SERVER_PORT` (8080 internally), `SPRING_DATA_REDIS_GENE_HOST`, `_PORT`, `_DATABASE`, `_PASSWORD`, `_TIMEOUT`, `_MIN_IDLE`, `_MAX_IDLE`, `_MAX_TOTAL` (prefix `SPRING_DATA_REDIS_GENE`), `JAVA_TOOL_OPTIONS` and logging levels. Local Compose publishes only API 18080 and Keycloak 18090 on loopback; Redis has no host port and requires the named `sequanom-app` ACL account. Only the explicit benchmark overlay publishes Redis 16389 on loopback. `compose.laptop-tuned.yaml` is optional measured tuning. The Compose Redis image is built locally from `docker/redis/Dockerfile` (pinned official Redis 7.2.17 Alpine base with updated distribution packages); build the current image before using `--no-build`. Scan the resulting image in CI because distribution package updates are time-dependent. Check configuration without disclosing generated secrets:
+Other variables: `SERVER_PORT` (8080 internally), `SPRING_DATA_REDIS_GENE_HOST`, `_PORT`, `_DATABASE`, `_PASSWORD`, `_TIMEOUT`, `_MIN_IDLE`, `_MAX_IDLE`, `_MAX_TOTAL` (prefix `SPRING_DATA_REDIS_GENE`), `JAVA_TOOL_OPTIONS` and logging levels. Local Compose publishes only API 18080 and Keycloak 18090 on loopback; Redis has no host port and requires the named `sequanom-app` ACL account. Only the explicit benchmark overlay publishes Redis 16389 on loopback. `compose.laptop-tuned.yaml` is optional measured tuning. The Compose Redis image is built locally from `docker/redis/Dockerfile` (pinned official Redis 7.2.17 Alpine base with updated distribution packages); build the current image before using `--no-build`. Check the resulting image for vulnerabilities because distribution package updates are time-dependent. Check configuration without disclosing generated secrets:
 
 ```sh
 docker compose --env-file dist/local-auth/.env config --quiet
@@ -119,6 +116,8 @@ variant_id	ref_context	alt_context	variant_offset
 ```
 
 IDs must be unique. Contexts are A/C/G/T (converted to uppercase), each at most 1000 bases. `variant_offset` is the zero-based edit boundary: before the substituted, inserted or deleted segment. The left prefix must match exactly; the shared suffix is inferred after the offset. At least 15 matching flanking bases must remain on each side. SNVs retain the original 31-base minimum at offset 15. For pure insertion/deletion, one changed segment is empty, the other contains 1-50 bases; the empty allele needs one extra shared base to span a 31-mer. Equal-length substitution blocks of 1-50 bases are supported. Unequal-length complex replacements, unobservable/repetitive contexts and larger changes are rejected. For anchored VCF indels, trim the common prefix and suffix, fetch the correct assembly flanks and place the offset AFTER the common anchor. The catalog contains known variants, not a whole reference genome. Keep the source, assembly, checksum and ID mapping. Publishing replaces the whole active catalog.
+
+For SNVs, both centered 31-mer signatures must be absent in the opposite supplied context, including its reverse complement. Catalogs built with v1.0.0 did not enforce this check for SNVs. After upgrading, validate and republish the original catalog before analysis; existing Redis generations are not retroactively validated.
 
 ### FASTQ inputs
 
@@ -318,27 +317,13 @@ See the [benchmark guide](../benchmark/README.md) and [input guide](../data/READ
 [Latest speed and accuracy measurements](../benchmark/oncology/sequanom_protected_20261227/README.md) include agreement with independent reference checks and a MutScan comparison.
 
 
-These are dated benchmark results, not a proof of fresh build, performance or deployment after re-packaging. Current source validation must be repeated with [testing](#testing). See [release gates](#release), [data](#data-format) and [security](../SECURITY.md). The results are for research use, not clinical or production certification.
+These are dated benchmark results, not a proof of fresh build, performance or deployment after re-packaging. Current source validation must be repeated with [testing](#testing). See [data](#data-format) and [security](../SECURITY.md). The results are for research use, not clinical or production certification.
 
-
-<a id="release"></a>
-
-## Source release checklist
-
-SequAnom v1.0.0 is a research-only source release. Maven version is 1.0.0; the Git tag identifies the source revision. Public distribution and registry publication are separate steps. Verify any exact archive before distribution.
-
-- [x] Original MIT license and preserved Maven Wrapper third-party notices.
-- [ ] Source package contents and per-file SHA-256 manifest checked by the archive test; raw external data and local credentials excluded.
-- [ ] Before publishing binaries/images: verify public links, licenses and SBOM inventory.
-- [ ] Independent CI and operational/security review for the actual deployment, backup and recovery.
-- [ ] Maintainer review and explicit publication decision.
-
-Versioned local build: `docker build -t sequanom:secure-dev .` and `docker build -t sequanom-redis:secure-dev docker/redis`;  Compose uses the development tag `sequanom:local` for benchmark compatibility. Source packaging: `python3 scripts/package_source.py` creates `dist/sequanom-server-v1.0.0-source.zip`; inspect the generated artifact/manifest rather than assuming it is publishable. Do not distribute local secrets, datasets, test volumes, binaries or source-derived restricted catalogs. Do not overwrite measured experiment outputs. See [notices](../THIRD_PARTY_NOTICES.md) and [security](../SECURITY.md).
 
 <a id="open-source"></a>
 
 ## Open source
 
-Original contributions to SequAnom are distributed under [MIT](../LICENSE). Preserve the license and third-party copyright/license notices when redistributing. Data and external tools retain their own conditions. Review [third-party notices](../THIRD_PARTY_NOTICES.md), [security](../SECURITY.md) and [release checklist](#release); a local tag does not imply public publication. The CI workflow tests and builds on pushes and pull requests; on a matching version tag it also prepares a source ZIP and SHA-256 as workflow artifacts. Hosted CI must still be verified after pushing.
+Original contributions to SequAnom are distributed under [MIT](../LICENSE). Preserve the license and third-party copyright/license notices when redistributing. Data and external tools retain their own conditions. Review [third-party notices](../THIRD_PARTY_NOTICES.md) and [security](../SECURITY.md).
 
 Contributions should document provenance, reproducible tests, input rights and interpretation limits. Do not commit credentials, identifiable patient material, raw external datasets or derived catalogs without verified redistribution rights.

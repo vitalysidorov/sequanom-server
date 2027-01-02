@@ -15,6 +15,6 @@ SequAnom is research software. Use synthetic/public or otherwise authorized non-
 
 Use a private vulnerability reporting channel: GitHub private reporting if enabled, otherwise request a private contact route from the maintainer. Provide affected revision and minimal redacted reproduction. Never publish exploit details, raw patient data, secrets, keys or complete production logs in public issues. No supported-version or response-time commitment is made for this research release.
 
-See [authentication and API](docs/GUIDE.md#api), [deployment](docs/GUIDE.md#kubernetes) and [release checklist](docs/GUIDE.md#release).
+See [authentication and API](docs/GUIDE.md#api) and [deployment](docs/GUIDE.md#kubernetes).
 
 Redis 7.2.17 default stays disabled for login and has only narrow AOF replay permissions. Do not remove these permissions: doing so can corrupt catalog recovery after restart. See the [ACL replay migration script](k8s/upgrade-redis-acl-replay.sh).

@@ -12,7 +12,7 @@
 
     <groupId>by.vs</groupId>
     <artifactId>sequanom</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <name>sequanom</name>
 
     <properties>

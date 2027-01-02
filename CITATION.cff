@@ -2,7 +2,12 @@ cff-version: 1.2.0
 message: "If you use this software, cite its actual source revision or archive SHA-256 and the specific dated benchmark reports. При использовании укажите фактическую версию исходников или SHA-256 архива и конкретные отчёты испытаний."
 title: SequAnom Server
 type: software
-version: 1.0.0
+version: 1.0.1
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25877767
+    description: Zenodo DOI for all versions
+repository-code: "https://github.com/vitalysidorov/sequanom-server"
 authors:
   - family-names: Sidorov
     given-names: Vitaly

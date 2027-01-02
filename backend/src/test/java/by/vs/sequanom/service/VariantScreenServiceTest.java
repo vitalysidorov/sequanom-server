@@ -62,6 +62,24 @@ class VariantScreenServiceTest {
     }
 
     @Test
+    void rejectsSnvWhenEitherSignatureOccursInOppositeContext() {
+        String left = "ACGTCGATCGGATCA", right = "TGCAGTACGATCGTA";
+        String refMotif = left + "A" + right, altMotif = left + "G" + right;
+        String spacer = "TTTTTTTTTT";
+        for (String repeated : new String[]{refMotif, altMotif,
+                reverseComplement(refMotif), reverseComplement(altMotif)}) {
+            String refContext = refMotif + spacer + repeated;
+            String altContext = altMotif + spacer + repeated;
+            var failure = assertThrows(IllegalArgumentException.class, () -> new VariantScreenService.Target(
+                    "repeat-snv", refContext, altContext, 15));
+            assertTrue(failure.getMessage().contains("no allele-specific signature"));
+        }
+        var valid = new VariantScreenService.Target("unique-snv", refMotif, altMotif, 15);
+        assertEquals(refMotif, valid.refSignature().sequence());
+        assertEquals(altMotif, valid.altSignature().sequence());
+    }
+
+    @Test
     void shortIndelsAndSubstitutionsKeepBothFlanks() {
         String left = ref.substring(0, offset);
         String right = ref.substring(offset);

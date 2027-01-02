@@ -22,13 +22,13 @@ class SourceArchiveTest(unittest.TestCase):
                 manifest_path = next(n for n in names if n.endswith("/RELEASE_MANIFEST.json"))
                 prefix = manifest_path.rsplit("/", 1)[0] + "/"
                 manifest = json.loads(archive.read(manifest_path))
-                self.assertEqual(manifest["version"], "v1.0.0")
-                self.assertEqual(prefix, "sequanom-server-v1.0.0/")
-                self.assertEqual(manifest["internalMavenVersion"], "1.0.0")
+                self.assertEqual(manifest["version"], "v1.0.1")
+                self.assertEqual(prefix, "sequanom-server-v1.0.1/")
+                self.assertEqual(manifest["internalMavenVersion"], "1.0.1")
                 import xml.etree.ElementTree as ET
                 pom = ET.fromstring(archive.read(prefix + "backend/pom.xml"))
-                self.assertEqual(pom.find("{http://maven.apache.org/POM/4.0.0}version").text, "1.0.0")
-                self.assertIn("version: 1.0.0", archive.read(prefix + "CITATION.cff").decode())
+                self.assertEqual(pom.find("{http://maven.apache.org/POM/4.0.0}version").text, "1.0.1")
+                self.assertIn("version: 1.0.1", archive.read(prefix + "CITATION.cff").decode())
                 self.assertIn("newTag: secure-dev", archive.read(prefix + "k8s/base/kustomization.yaml").decode())
                 self.assertIn("newTag: local", archive.read(prefix + "k8s/local/kustomization.yaml").decode())
                 self.assertIn("compose.benchmark.yaml", manifest["contents"])

@@ -6,7 +6,7 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "v1.0.0"
+VERSION = "v1.0.1"
 PREFIX = "sequanom-server-" + VERSION
 TOP = ("LICENSE README.md README.ru.md CHANGELOG.md CITATION.cff CONTRIBUTING.md "
        "SECURITY.md THIRD_PARTY_NOTICES.md Dockerfile compose.yaml "
@@ -77,13 +77,13 @@ def main():
     p.add_argument("--out", type=Path, default=ROOT / "dist" / (PREFIX + "-source.zip"))
     a = p.parse_args()
     entries = [(rel, path.read_bytes()) for path, rel in collect()]
-    manifest = {"version": VERSION, "internalMavenVersion": "1.0.0",
+    manifest = {"version": VERSION, "internalMavenVersion": "1.0.1",
                 "contents": {rel: hashlib.sha256(body).hexdigest() for rel, body in entries}}
     entries.append(("RELEASE_MANIFEST.json", (json.dumps(manifest, indent=2) + "\n").encode()))
     a.out.parent.mkdir(parents=True, exist_ok=True)
     with ZipFile(a.out, "x", compression=ZIP_DEFLATED) as z:
         for rel, body in entries:
-            info = ZipInfo(PREFIX + "/" + rel, (2026, 12, 31, 0, 0, 0))
+            info = ZipInfo(PREFIX + "/" + rel, (2027, 1, 2, 0, 0, 0))
             info.compress_type = ZIP_DEFLATED
             info.external_attr = (0o755 if rel.endswith(".sh") or rel == "mvnw" else 0o644) << 16
             z.writestr(info, body)

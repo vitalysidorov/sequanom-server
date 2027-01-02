@@ -2,6 +2,8 @@
 
 Only the latest speed and accuracy measurements are retained here. The tested application image is identified in [configuration.json](measured/configuration.json). These are archived observations of the protected build, not a fresh run of the eventual release tag.
 
+The retained 100,000-target SNV and mixed catalogs each contain five unlabeled SNVs whose signatures also occur in the opposite context. The stricter SNV validator rejects these catalogs. To reproduce the archived inputs and measurements unchanged, use the v1.0.0 source tag in an isolated environment. For new experiments, exclude indistinguishable targets, record the resulting catalog size and checksum, and report new measurements. The original measurements and checksums remain unchanged.
+
 ## Method
 
 Ryzen 3 2200U, 2 cores / 4 threads, Windows/WSL2. Isolated local Docker Compose, Keycloak JWT and named Redis ACL, loopback HTTP. Client wall time includes request/response, but excludes OAuth token acquisition. SequAnom uses a warm prebuilt catalog; MutScan 1.14.1 uses a fresh CLI process (four threads, 3,500,000 KiB address-space cap) including catalog preparation. These are different workflows, not isolated algorithm CPU timings. All samples are synthetic or public SEQC2 reference cell lines, not patients.
