@@ -44,6 +44,8 @@ variant_id	ref_context	alt_context	variant_offset
 
 Use tabs. IDs are unique. A/C/G/T contexts share the left and right flanks (at least 15 bases each); `variant_offset` is the zero-based start of the edit, after the common left flank. Insertions/deletions have different context lengths. The empty allele needs one extra shared base for a 31-mer across the junction. Repetitive contexts without distinguishable signatures are rejected. [Data format](docs/GUIDE.md#data-format)
 
+To prepare a TSV catalog from VCF (including `.vcf.gz`) and the matching reference FASTA, use [SequAnom catalog tools](https://github.com/vitalysidorov/sequanom-catalog-tools). The converter checks REF alleles, extracts contexts and reports excluded variants.
+
 Publish the TSV with a catalog administrator account, then analyze FASTQ with a researcher account:
 
 ```bash

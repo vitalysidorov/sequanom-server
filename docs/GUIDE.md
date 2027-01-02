@@ -117,6 +117,8 @@ variant_id	ref_context	alt_context	variant_offset
 
 IDs must be unique. Contexts are A/C/G/T (converted to uppercase), each at most 1000 bases. `variant_offset` is the zero-based edit boundary: before the substituted, inserted or deleted segment. The left prefix must match exactly; the shared suffix is inferred after the offset. At least 15 matching flanking bases must remain on each side. SNVs retain the original 31-base minimum at offset 15. For pure insertion/deletion, one changed segment is empty, the other contains 1-50 bases; the empty allele needs one extra shared base to span a 31-mer. Equal-length substitution blocks of 1-50 bases are supported. Unequal-length complex replacements, unobservable/repetitive contexts and larger changes are rejected. For anchored VCF indels, trim the common prefix and suffix, fetch the correct assembly flanks and place the offset AFTER the common anchor. The catalog contains known variants, not a whole reference genome. Keep the source, assembly, checksum and ID mapping. Publishing replaces the whole active catalog.
 
+To prepare a TSV catalog from VCF (including `.vcf.gz`) and the matching reference FASTA, use [SequAnom catalog tools](https://github.com/vitalysidorov/sequanom-catalog-tools). The converter checks REF alleles, extracts contexts and reports excluded variants.
+
 For SNVs, both centered 31-mer signatures must be absent in the opposite supplied context, including its reverse complement. Catalogs built with v1.0.0 did not enforce this check for SNVs. After upgrading, validate and republish the original catalog before analysis; existing Redis generations are not retroactively validated.
 
 ### FASTQ inputs

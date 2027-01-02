@@ -74,6 +74,8 @@ python3 client/sequanom.py --device-login --output dist/demo/result.json screen 
 
 If Keycloak automatically selects a previous session, sign out or use a private browser window. The CLI does not require passwords or tokens as command-line arguments.
 
+To use your own VCF and matching reference FASTA instead of the synthetic catalog, prepare `targets.tsv` with [SequAnom catalog tools](https://github.com/vitalysidorov/sequanom-catalog-tools) and review the excluded-variant report before publication.
+
 ## 5. Stop the demonstration
 
 ```bash
