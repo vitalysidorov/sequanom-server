@@ -3,6 +3,7 @@ message: "If you use this software, cite its actual source revision or archive S
 title: SequAnom Server
 type: software
 version: 1.0.1
+doi: 10.5281/zenodo.25896618
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25877767
